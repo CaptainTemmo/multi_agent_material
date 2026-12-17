@@ -16,7 +16,12 @@ class PublicationTests(unittest.TestCase):
     def test_default_paths_outside_source_tree(self):
         self.assertFalse(db.BUILD.resolve().is_relative_to(db.ROOT))
         self.assertTrue(db.DB.is_relative_to(db.BUILD))
-        self.assertFalse((db.ROOT / ".gitignore").exists())
+
+    def test_release_includes_ignore_rules_and_public_traces(self):
+        files = public_files(db.ROOT)
+        self.assertIn(db.ROOT / ".gitignore", files)
+        for name in ("glm-calls.jsonl", "events.jsonl"):
+            self.assertIn(db.ROOT / "reports" / name, files)
 
     def test_secret_patterns(self):
         token = "b" * 32 + "." + "C" * 16
@@ -43,13 +48,13 @@ class PublicationTests(unittest.TestCase):
             root = Path(tmp)
             for folder in (*ALLOW, "reports"):
                 (root / folder).mkdir()
-            for name in ("README.md", "demo.py"):
+            for name in ("README.md", "demo.py", ".gitignore"):
                 (root / name).touch()
             for name in PUBLIC_REPORTS | {"personal.json", "glm-queries.jsonl"}:
                 (root / "reports" / name).touch()
             (root / "data" / ".env.json").touch()
             files = public_files(root)
-            self.assertEqual(len(files), len(PUBLIC_REPORTS) + 2)
+            self.assertEqual(len(files), len(PUBLIC_REPORTS) + 3)
             (root / "reports" / "glm-history.jsonl").write_text("a"*32 + "." + "X"*16)
             with self.assertRaises(ValueError):
                 public_files(root)

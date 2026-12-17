@@ -29,7 +29,7 @@ ALLOW = {
 
 
 def public_files(root):
-    files = [root / "demo.py", root / "README.md"]
+    files = [root / "demo.py", root / "README.md", root / ".gitignore"]
     files.extend(root / "reports" / name for name in sorted(PUBLIC_REPORTS))
     for folder, suffixes in ALLOW.items():
         files.extend(sorted(p for p in (root / folder).iterdir()

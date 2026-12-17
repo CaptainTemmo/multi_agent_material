@@ -1,0 +1,28 @@
+# Local runtime outputs and credentials
+build/
+multi_agent_material-local/
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+logs/
+*.log
+glm-queries.jsonl
+probe-calls.jsonl
+glm-calls.jsonl
+events.jsonl
+
+# Public, reproducible experiment records
+!/reports/glm-calls.jsonl
+!/reports/events.jsonl
+
+# Article downloads, Python caches and release archives
+.work/
+*.xml
+*.pdf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.zip
