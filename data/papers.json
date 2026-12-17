@@ -1,0 +1,7330 @@
+[
+  {
+    "id": "PMC8911846",
+    "doi": "10.3390/ma15051978",
+    "title": "Effects of Annealing and Solution Treatments on the Microstructure and Mechanical Properties of Ti6Al4V Manufactured by Selective Laser Melting",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8911846/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8911846.1/PMC8911846.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.11",
+      "V": "4.02",
+      "basis": "粉末化学分析，质量百分比",
+      "location": "materials-15-01978-t001 · 含表头第 2 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 YS",
+    "difficulty": "低",
+    "abstract_sha256": "df33d9136a399a7cdd994bfd6835a09c2c4074447e6c2f6ac0781d73992f0292",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 38,
+        "end": 61
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 128,
+        "end": 137
+      },
+      {
+        "topic": "structure",
+        "term": "α′",
+        "start": 183,
+        "end": 185
+      },
+      {
+        "topic": "process",
+        "term": "Annealing",
+        "start": 210,
+        "end": 219
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 252,
+        "end": 267
+      },
+      {
+        "topic": "property",
+        "term": "mechanical performance",
+        "start": 315,
+        "end": 337
+      },
+      {
+        "topic": "signal",
+        "term": "850 °C",
+        "start": 449,
+        "end": 455
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 521,
+        "end": 535
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 628,
+        "end": 644
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 628,
+        "end": 635
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 636,
+        "end": 644
+      },
+      {
+        "topic": "signal",
+        "term": "986 MPa",
+        "start": 922,
+        "end": 929
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 1084,
+        "end": 1092
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1257,
+        "end": 1267
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1271,
+        "end": 1279
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 1395,
+        "end": 1400
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 1401,
+        "end": 1409
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 1518,
+        "end": 1524
+      }
+    ]
+  },
+  {
+    "id": "PMC8875346",
+    "doi": "10.3390/mi13020331",
+    "title": "Densification, Tailored Microstructure, and Mechanical Properties of Selective Laser Melted Ti–6Al–4V Alloy via Annealing Heat Treatment",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8875346/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8875346.1/PMC8875346.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.5",
+      "V": "3.9",
+      "basis": "粉末比例，表头仅标 %",
+      "location": "micromachines-13-00331-t001 · 含表头第 2 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 Ultimate Tensile Strength",
+    "difficulty": "低",
+    "abstract_sha256": "ca141559a52fddb6729b54f22f1a2da7b981ae28fc47410fd025233f8e4f19f0",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "densification",
+        "start": 66,
+        "end": 79
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 81,
+        "end": 95
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 101,
+        "end": 122
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 128,
+        "end": 137
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 155,
+        "end": 178
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 198,
+        "end": 207
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 208,
+        "end": 222
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 599,
+        "end": 615
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 599,
+        "end": 606
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 607,
+        "end": 615
+      },
+      {
+        "topic": "signal",
+        "term": "1204 MPa",
+        "start": 619,
+        "end": 627
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 632,
+        "end": 642
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 725,
+        "end": 739
+      },
+      {
+        "topic": "structure",
+        "term": "columnar grains",
+        "start": 827,
+        "end": 842
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 836,
+        "end": 842
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 865,
+        "end": 876
+      },
+      {
+        "topic": "signal",
+        "term": "1050 °C",
+        "start": 1045,
+        "end": 1052
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 1094,
+        "end": 1099
+      }
+    ]
+  },
+  {
+    "id": "PMC10648098",
+    "doi": "10.3390/ma16216947",
+    "title": "Achieving an Excellent Strength and Ductility Balance in Additive Manufactured Ti-6Al-4V Alloy through Multi-Step High-to-Low-Temperature Heat Treatment",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10648098/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10648098.1/PMC10648098.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.52",
+      "V": "4.27",
+      "basis": "粉末实测，质量百分比",
+      "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 UTS",
+    "difficulty": "中",
+    "abstract_sha256": "2533634e8399b976b775149bffa4f6332901fcefd50d61e4ccb832fb38e5d27c",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 182,
+        "end": 191
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 221,
+        "end": 230
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 247,
+        "end": 268
+      },
+      {
+        "topic": "structure",
+        "term": "α′",
+        "start": 312,
+        "end": 314
+      },
+      {
+        "topic": "structure",
+        "term": "columnar prior",
+        "start": 330,
+        "end": 344
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 347,
+        "end": 353
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 360,
+        "end": 374
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 493,
+        "end": 498
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 525,
+        "end": 539
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 544,
+        "end": 551
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 804,
+        "end": 812
+      },
+      {
+        "topic": "signal",
+        "term": "1400 MPa",
+        "start": 815,
+        "end": 823
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 933,
+        "end": 941
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 982,
+        "end": 992
+      }
+    ]
+  },
+  {
+    "id": "PMC8509325",
+    "doi": "10.3390/ma14195524",
+    "title": "Microstructural Tailoring and Enhancement in Compressive Properties of Additive Manufactured Ti-6Al-4V Alloy through Heat Treatment",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8509325/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8509325.1/PMC8509325.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V ELI",
+      "Al": null,
+      "V": null,
+      "basis": "仅确认牌号，未采集元素比例",
+      "location": "正文 p5"
+    },
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "5daca3d91a0299f562a0c5af2daa5063c1cc9bcfa59857577ca5f43e309baa58",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 36,
+        "end": 59
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 282,
+        "end": 296
+      },
+      {
+        "topic": "structure",
+        "term": "α′",
+        "start": 315,
+        "end": 317
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 335,
+        "end": 356
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 420,
+        "end": 429
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 481,
+        "end": 495
+      },
+      {
+        "topic": "signal",
+        "term": "1000 °C",
+        "start": 553,
+        "end": 560
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscopy",
+        "start": 828,
+        "end": 856
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 907,
+        "end": 920
+      },
+      {
+        "topic": "property",
+        "term": "compressive",
+        "start": 925,
+        "end": 936
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 1057,
+        "end": 1064
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 1069,
+        "end": 1074
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 1129,
+        "end": 1137
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 1139,
+        "end": 1144
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1161,
+        "end": 1169
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1226,
+        "end": 1236
+      },
+      {
+        "topic": "structure",
+        "term": "columnar α",
+        "start": 1274,
+        "end": 1284
+      }
+    ]
+  },
+  {
+    "id": "PMC11433528",
+    "doi": "10.3390/ma17184604",
+    "title": "Microstructure and Mechanical Properties of As-Built Ti-6Al-4V and Ti-6Al-7Nb Alloys Produced by Selective Laser Melting Technology",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11433528/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11433528.1/PMC11433528.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.00",
+      "V": "4.00",
+      "basis": "粉末报告值，质量百分比",
+      "location": "materials-17-04604-t001 · 含表头第 2 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 5 表头或行名含 HV0.05",
+    "difficulty": "高",
+    "abstract_sha256": "012114550ebd65be14a5313cf30c074096c819c6f29aef2c656f51e57e467bf6",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 48,
+        "end": 71
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 237,
+        "end": 253
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 255,
+        "end": 269
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 274,
+        "end": 295
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 299,
+        "end": 308
+      },
+      {
+        "topic": "process",
+        "term": "energy density",
+        "start": 657,
+        "end": 671
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 741,
+        "end": 750
+      },
+      {
+        "topic": "structure",
+        "term": "columnar β",
+        "start": 922,
+        "end": 932
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 939,
+        "end": 945
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 963,
+        "end": 965
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1007,
+        "end": 1023
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 1007,
+        "end": 1014
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1015,
+        "end": 1023
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1215,
+        "end": 1225
+      }
+    ]
+  },
+  {
+    "id": "PMC6356939",
+    "doi": "10.3390/ma12020321",
+    "title": "The Martensitic Transformation and Mechanical Properties of Ti6Al4V Prepared via Selective Laser Melting",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6356939/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6356939.1/PMC6356939.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.25",
+      "V": "3.90",
+      "basis": "粉末报告值，质量百分比",
+      "location": "materials-12-00321-t002 · 含表头第 2 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 Elastic Modulus",
+    "difficulty": "低",
+    "abstract_sha256": "572558005573a7e108ea5ef5b893758398cdc802d323cc609323fa4a7728e15f",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 30,
+        "end": 44
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 48,
+        "end": 55
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 80,
+        "end": 103
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 136,
+        "end": 147
+      },
+      {
+        "topic": "method",
+        "term": "X-ray diffraction",
+        "start": 314,
+        "end": 331
+      },
+      {
+        "topic": "method",
+        "term": "tensile test",
+        "start": 382,
+        "end": 394
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 382,
+        "end": 389
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 461,
+        "end": 482
+      },
+      {
+        "topic": "structure",
+        "term": "columnar grain",
+        "start": 519,
+        "end": 533
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 528,
+        "end": 533
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 970,
+        "end": 975
+      },
+      {
+        "topic": "process",
+        "term": "stress relieving",
+        "start": 1053,
+        "end": 1069
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1324,
+        "end": 1340
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1332,
+        "end": 1340
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 1345,
+        "end": 1353
+      },
+      {
+        "topic": "property",
+        "term": "plasticity",
+        "start": 1370,
+        "end": 1380
+      }
+    ]
+  },
+  {
+    "id": "PMC12787245",
+    "doi": "10.3390/ma19010080",
+    "title": "Evolution of the Metallographic Structure of Additively Manufactured Ti-6Al-4V and Ti-6Al-7Nb Titanium Alloys",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787245/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12787245.1/PMC12787245.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.00",
+      "V": "4.00",
+      "basis": "粉末供应商证书，质量百分比",
+      "location": "materials-19-00080-t001 · 含表头第 2 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 9 表头或行名含 E [GPa]",
+    "difficulty": "高",
+    "abstract_sha256": "b99237f7e72b850226da7a591f0fb323ca7b25c143f9602e875a18c871b16426",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 106,
+        "end": 115
+      },
+      {
+        "topic": "process",
+        "term": "L-PBF",
+        "start": 159,
+        "end": 164
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 220,
+        "end": 228
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 263,
+        "end": 265
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 294,
+        "end": 303
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 335,
+        "end": 349
+      },
+      {
+        "topic": "signal",
+        "term": "1000 °C",
+        "start": 357,
+        "end": 364
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 462,
+        "end": 477
+      },
+      {
+        "topic": "structure",
+        "term": "columnar structure",
+        "start": 502,
+        "end": 520
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 664,
+        "end": 669
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 696,
+        "end": 709
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 714,
+        "end": 735
+      },
+      {
+        "topic": "signal",
+        "term": "1 HV",
+        "start": 834,
+        "end": 838
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 961,
+        "end": 971
+      }
+    ]
+  },
+  {
+    "id": "PMC5951421",
+    "doi": "10.3390/ma11040537",
+    "title": "Influence of Inherent Surface and Internal Defects on Mechanical Properties of Additively Manufactured Ti6Al4V Alloy: Comparison between Selective Laser Melting and Electron Beam Melting",
+    "year": 2018,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951421/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5951421.1/PMC5951421.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti6Al4V",
+      "Al": null,
+      "V": null,
+      "basis": "仅确认牌号，未采集元素比例",
+      "location": "正文 p9"
+    },
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 Yield Strength",
+    "difficulty": "高",
+    "abstract_sha256": "1445d823ec0535eb23e45be2faf7e3183680d14ce13cd32d5d94f755140cf895",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 132,
+        "end": 139
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 160,
+        "end": 167
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 283,
+        "end": 306
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 361,
+        "end": 382
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 607,
+        "end": 621
+      },
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 651,
+        "end": 666
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 754,
+        "end": 763
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 786,
+        "end": 793
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 807,
+        "end": 815
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1097,
+        "end": 1105
+      }
+    ]
+  },
+  {
+    "id": "PMC12347111",
+    "doi": "10.3390/ma18153475",
+    "title": "Mechanical Properties and Fatigue Life Estimation of Selective-Laser-Manufactured Ti6Al4V Alloys in a Comparison Between Annealing Treatment and Hot Isostatic Pressing",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347111/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12347111.1/PMC12347111.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti6Al4V",
+      "Al": null,
+      "V": null,
+      "basis": "仅确认牌号，未采集元素比例",
+      "location": "正文 p4"
+    },
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Fatigue Life",
+    "difficulty": "中",
+    "abstract_sha256": "418e7b3577399ee4a0af358484ecb5cbde625938eb13bd87dabf6fe97762ada1",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 196,
+        "end": 211
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 215,
+        "end": 224
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 234,
+        "end": 256
+      },
+      {
+        "topic": "property",
+        "term": "mechanical performance",
+        "start": 312,
+        "end": 334
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 437,
+        "end": 444
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 525,
+        "end": 540
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 545,
+        "end": 551
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 694,
+        "end": 702
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 814,
+        "end": 821
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 1001,
+        "end": 1006
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1092,
+        "end": 1100
+      },
+      {
+        "topic": "property",
+        "term": "plasticity",
+        "start": 1121,
+        "end": 1131
+      }
+    ]
+  },
+  {
+    "id": "PMC13363186",
+    "doi": "10.3390/ma19132888",
+    "title": "Characterization of Powder Bed Fusion–Laser Beam Ti6Al4V Samples in the As-Built and Stress-Relief States",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13363186/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13363186.1/PMC13363186.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": {
+      "grade": "Ti-6Al-4V",
+      "Al": "6.19",
+      "V": "4.3",
+      "basis": "粉末报告值，质量百分比",
+      "location": "materials-19-02888-t001 · 含表头第 3 行 · Al、V 列"
+    },
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Mechanical properties",
+    "difficulty": "低",
+    "abstract_sha256": "8e2912a7ec3a53e1b2b9d9be0c97a9fe8009c2c6f38071c5855a33e55ab9d9f3",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "powder bed fusion–laser",
+        "start": 26,
+        "end": 49
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 65,
+        "end": 72
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 103,
+        "end": 117
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 109,
+        "end": 117
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 130,
+        "end": 139
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 251,
+        "end": 265
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 390,
+        "end": 405
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 414,
+        "end": 435
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 440,
+        "end": 449
+      },
+      {
+        "topic": "signal",
+        "term": "500 °C",
+        "start": 546,
+        "end": 552
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscopy",
+        "start": 693,
+        "end": 721
+      },
+      {
+        "topic": "method",
+        "term": "X-ray diffraction",
+        "start": 733,
+        "end": 750
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 807,
+        "end": 820
+      },
+      {
+        "topic": "method",
+        "term": "tensile testing",
+        "start": 833,
+        "end": 848
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 833,
+        "end": 840
+      },
+      {
+        "topic": "property",
+        "term": "Residual stress",
+        "start": 925,
+        "end": 940
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 1096,
+        "end": 1107
+      },
+      {
+        "topic": "structure",
+        "term": "columnar grains",
+        "start": 1126,
+        "end": 1141
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 1135,
+        "end": 1141
+      }
+    ]
+  },
+  {
+    "id": "PMC6678663",
+    "doi": "10.3390/ma12142331",
+    "title": "Effect of Laser Energy Density, Internal Porosity and Heat Treatment on Mechanical Behavior of Biomedical Ti6Al4V Alloy Obtained with DMLS Technology",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6678663/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6678663.1/PMC6678663.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 Rm [MPa]",
+    "difficulty": "低",
+    "abstract_sha256": "590324cf37f7cb062a9fa5b03b5734d5388d6ad046a0f9b285f0442cd60d2da3",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 124,
+        "end": 138
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 159,
+        "end": 180
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 184,
+        "end": 191
+      },
+      {
+        "topic": "method",
+        "term": "micro-CT",
+        "start": 268,
+        "end": 276
+      },
+      {
+        "topic": "process",
+        "term": "energy density",
+        "start": 337,
+        "end": 351
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 391,
+        "end": 399
+      },
+      {
+        "topic": "signal",
+        "term": "210 W",
+        "start": 443,
+        "end": 448
+      },
+      {
+        "topic": "signal",
+        "term": "1300 mm/s",
+        "start": 454,
+        "end": 463
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 570,
+        "end": 586
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 570,
+        "end": 577
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 578,
+        "end": 586
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 601,
+        "end": 615
+      },
+      {
+        "topic": "process",
+        "term": "DMLS",
+        "start": 632,
+        "end": 636
+      },
+      {
+        "topic": "signal",
+        "term": "126.17 MPa",
+        "start": 725,
+        "end": 735
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 789,
+        "end": 799
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 885,
+        "end": 894
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 934,
+        "end": 948
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 957,
+        "end": 959
+      },
+      {
+        "topic": "structure",
+        "term": "columnar prior",
+        "start": 975,
+        "end": 989
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 992,
+        "end": 998
+      },
+      {
+        "topic": "method",
+        "term": "X-Ray Diffraction",
+        "start": 1000,
+        "end": 1017
+      },
+      {
+        "topic": "signal",
+        "term": "850 °C",
+        "start": 1065,
+        "end": 1071
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 1128,
+        "end": 1133
+      }
+    ]
+  },
+  {
+    "id": "PMC5793644",
+    "doi": "10.3390/ma11010146",
+    "title": "Selective Laser Melting Produced Ti-6Al-4V: Post-Process Heat Treatments to Achieve Superior Tensile Properties",
+    "year": 2018,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5793644/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5793644.1/PMC5793644.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "8 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "763a2469bbadaae004bc2bf017bf5603d4959e00e59eb8c1541d832f12e72c53",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 21,
+        "end": 36
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 48,
+        "end": 71
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 81,
+        "end": 90
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 115,
+        "end": 129
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 153,
+        "end": 160
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 344,
+        "end": 365
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 425,
+        "end": 434
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 580,
+        "end": 585
+      },
+      {
+        "topic": "method",
+        "term": "tensile tests",
+        "start": 687,
+        "end": 700
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 797,
+        "end": 799
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 974,
+        "end": 983
+      }
+    ]
+  },
+  {
+    "id": "PMC8432494",
+    "doi": "10.3390/ma14174804",
+    "title": "Wetting and Spreading of AgCuTi on Selective Laser-Melted Ti-6Al-4V",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432494/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8432494.1/PMC8432494.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "287dd15debb70bb7d7c3d4996db741bf293c06b1a535af11283404cfd08377ad",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 221,
+        "end": 230
+      },
+      {
+        "topic": "property",
+        "term": "wettability",
+        "start": 358,
+        "end": 369
+      },
+      {
+        "topic": "signal",
+        "term": "850 °C",
+        "start": 770,
+        "end": 776
+      }
+    ]
+  },
+  {
+    "id": "PMC12387259",
+    "doi": "10.3390/ma18163756",
+    "title": "Effect of Geometry on Local Microstructure in Ti-6Al-4V Fabricated by Laser Powder Bed Fusion",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387259/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12387259.1/PMC12387259.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 Yield Strength",
+    "difficulty": "中",
+    "abstract_sha256": "c08dbe8898820dabd432719000b382802ef152054340de0c474620bb9c200949",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 128,
+        "end": 137
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 149,
+        "end": 163
+      },
+      {
+        "topic": "property",
+        "term": "mechanical performance",
+        "start": 426,
+        "end": 448
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 670,
+        "end": 681
+      },
+      {
+        "topic": "signal",
+        "term": "150 W",
+        "start": 691,
+        "end": 696
+      },
+      {
+        "topic": "structure",
+        "term": "martensite",
+        "start": 828,
+        "end": 838
+      },
+      {
+        "topic": "structure",
+        "term": "α+β",
+        "start": 901,
+        "end": 904
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 905,
+        "end": 913
+      },
+      {
+        "topic": "structure",
+        "term": "columnar prime",
+        "start": 1028,
+        "end": 1042
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 1045,
+        "end": 1050
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 1140,
+        "end": 1154
+      }
+    ]
+  },
+  {
+    "id": "PMC5506958",
+    "doi": "10.3390/ma10040348",
+    "title": "An Assessment of Subsurface Residual Stress Analysis in SLM Ti-6Al-4V",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5506958/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5506958.1/PMC5506958.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "表 2 为衍射弹性常数，排除",
+    "difficulty": "中",
+    "abstract_sha256": "4a74afac2d2e0ba20d6ec2b7ab0e07ece21eeacf95f8872f068ef6ace2c8b33f",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 48,
+        "end": 71
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 94,
+        "end": 108
+      },
+      {
+        "topic": "process",
+        "term": "energy density",
+        "start": 154,
+        "end": 168
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 176,
+        "end": 191
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 210,
+        "end": 217
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 324,
+        "end": 331
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 662,
+        "end": 676
+      }
+    ]
+  },
+  {
+    "id": "PMC12706043",
+    "doi": "10.1038/s41598-025-27513-9",
+    "title": "Effect of process parameters on surface integrity in laser powder bed fusion of Ti-6Al-4V alloy",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12706043/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12706043.1/PMC12706043.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "6 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "5d790ef17ed6216a3e61864ead2a0c7350ac8eeef4ec99fe8dcfabf86b9c0eb3",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 43,
+        "end": 52
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 80,
+        "end": 87
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 142,
+        "end": 150
+      },
+      {
+        "topic": "property",
+        "term": "residual stresses",
+        "start": 205,
+        "end": 222
+      },
+      {
+        "topic": "process",
+        "term": "energy densities",
+        "start": 470,
+        "end": 486
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 531,
+        "end": 542
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 547,
+        "end": 561
+      },
+      {
+        "topic": "structure",
+        "term": "melt pools",
+        "start": 728,
+        "end": 738
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 759,
+        "end": 768
+      }
+    ]
+  },
+  {
+    "id": "PMC6982097",
+    "doi": "10.3390/ma13010117",
+    "title": "The Effects of Feature Sizes in Selectively Laser Melted Ti-6Al-4V Parts on the Validity of Optimised Process Parameters",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6982097/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6982097.1/PMC6982097.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "bf6d5a75345d9a19e47db1966a195e70358e37ca9a22bcfd7ddd21eca98b2f85",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 45,
+        "end": 53
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 84,
+        "end": 93
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 167,
+        "end": 190
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 604,
+        "end": 612
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 614,
+        "end": 629
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 645,
+        "end": 666
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 870,
+        "end": 886
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 974,
+        "end": 982
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 1270,
+        "end": 1277
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 1331,
+        "end": 1345
+      }
+    ]
+  },
+  {
+    "id": "PMC9025229",
+    "doi": "10.3390/ma15082850",
+    "title": "A Numerical Study on the Mesoscopic Characteristics of Ti-6Al-4V by Selective Laser Melting",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9025229/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9025229.1/PMC9025229.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "c5e55d3b9c72cb4260e1094c00f589e566747d77a567e7977dc422d80d588da8",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "structure",
+        "term": "molten pool",
+        "start": 150,
+        "end": 161
+      },
+      {
+        "topic": "method",
+        "term": "simulation",
+        "start": 263,
+        "end": 273
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 906,
+        "end": 915
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 1114,
+        "end": 1125
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 1130,
+        "end": 1144
+      }
+    ]
+  },
+  {
+    "id": "PMC9369844",
+    "doi": "10.3390/ma15155298",
+    "title": "Optimized XGBoost Model with Small Dataset for Predicting Relative Density of Ti-6Al-4V Parts Manufactured by Selective Laser Melting",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9369844/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9369844.1/PMC9369844.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "5 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "25b75bd54601024e4b5c601efb5291e59f2dd02e4eb63dcc5a049bb111d6308c",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 27,
+        "end": 36
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 57,
+        "end": 80
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 239,
+        "end": 255
+      },
+      {
+        "topic": "method",
+        "term": "XGBoost",
+        "start": 346,
+        "end": 353
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 1301,
+        "end": 1322
+      }
+    ]
+  },
+  {
+    "id": "PMC12370976",
+    "doi": "10.1038/s41598-025-16282-0",
+    "title": "Microstructure and corrosion resistance of hybrid additively manufactured Ti-6Al-4V via laser powder bed fusion",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370976/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12370976.1/PMC12370976.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "e339566332de04932bb663c027f9eaf0b4acea88dbfb820b6749e0d174625361",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 290,
+        "end": 299
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 371,
+        "end": 394
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 411,
+        "end": 420
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 512,
+        "end": 521
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 539,
+        "end": 553
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 559,
+        "end": 572
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 963,
+        "end": 969
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 1161,
+        "end": 1166
+      }
+    ]
+  },
+  {
+    "id": "PMC8516886",
+    "doi": "10.1038/s41598-021-99959-6",
+    "title": "Impact of surface and pore characteristics on fatigue life of laser powder bed fusion Ti–6Al–4V alloy described by neural network models",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516886/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8516886.1/PMC8516886.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 HCF cycle",
+    "difficulty": "中",
+    "abstract_sha256": "6f4e39b56f986be07e677776032bfb32bfdc74b890b5ebaf87fc062ca2dc980f",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 38,
+        "end": 47
+      },
+      {
+        "topic": "structure",
+        "term": "pore",
+        "start": 52,
+        "end": 56
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 76,
+        "end": 83
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 93,
+        "end": 116
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 124,
+        "end": 133
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 208,
+        "end": 219
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 236,
+        "end": 250
+      },
+      {
+        "topic": "method",
+        "term": "tomography",
+        "start": 384,
+        "end": 394
+      },
+      {
+        "topic": "method",
+        "term": "machine learning",
+        "start": 1014,
+        "end": 1030
+      }
+    ]
+  },
+  {
+    "id": "PMC7436019",
+    "doi": "10.3390/ma13153348",
+    "title": "Pandora’s Box–Influence of Contour Parameters on Roughness and Subsurface Residual Stresses in Laser Powder Bed Fusion of Ti-6Al-4V",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7436019/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7436019.1/PMC7436019.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "6 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "566e1e5273b8b57709321383082cde1b3e589580e1219b04ab66b75b4e569890",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "scan strategies",
+        "start": 12,
+        "end": 27
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 31,
+        "end": 54
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 65,
+        "end": 74
+      },
+      {
+        "topic": "property",
+        "term": "residual stresses",
+        "start": 179,
+        "end": 196
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 307,
+        "end": 316
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 390,
+        "end": 401
+      },
+      {
+        "topic": "signal",
+        "term": "800 MPa",
+        "start": 636,
+        "end": 643
+      },
+      {
+        "topic": "signal",
+        "term": "100 W",
+        "start": 793,
+        "end": 798
+      },
+      {
+        "topic": "signal",
+        "term": "1050 mm/s",
+        "start": 803,
+        "end": 812
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 980,
+        "end": 989
+      }
+    ]
+  },
+  {
+    "id": "PMC6911884",
+    "doi": "10.1016/j.heliyon.2019.e02813",
+    "title": "The effect of oxygen pickup during selective laser melting on the microstructure and mechanical properties of Ti–6Al–4V lattices",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911884/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6911884.1/PMC6911884.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Failure Stress",
+    "difficulty": "中",
+    "abstract_sha256": "7b23c84947ac7c44263a696d6d3a4da755e92a843df9985387afd0650b8a9aa4",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 42,
+        "end": 65
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 197,
+        "end": 206
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 213,
+        "end": 227
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 641,
+        "end": 648
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 871,
+        "end": 880
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 899,
+        "end": 907
+      },
+      {
+        "topic": "property",
+        "term": "compression",
+        "start": 920,
+        "end": 931
+      }
+    ]
+  },
+  {
+    "id": "PMC6073386",
+    "doi": "10.3390/ma11071237",
+    "title": "Beam Diameter Dependence of Performance in Thick-Layer and High-Power Selective Laser Melting of Ti-6Al-4V",
+    "year": 2018,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6073386/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6073386.1/PMC6073386.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 Yield Strength",
+    "difficulty": "低",
+    "abstract_sha256": "e917a65265c9fcdc2b1a70bd4b28cc5223a5bf2b72f1da8809fc4814841b5d11",
+    "cues": [
+      {
+        "topic": "signal",
+        "term": "400 W",
+        "start": 2,
+        "end": 7
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 60,
+        "end": 69
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 164,
+        "end": 178
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 183,
+        "end": 204
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 329,
+        "end": 335
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 456,
+        "end": 465
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 865,
+        "end": 879
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 871,
+        "end": 879
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 890,
+        "end": 906
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 890,
+        "end": 897
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 911,
+        "end": 921
+      },
+      {
+        "topic": "signal",
+        "term": "1150 MPa",
+        "start": 927,
+        "end": 935
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 1151,
+        "end": 1174
+      }
+    ]
+  },
+  {
+    "id": "PMC7345457",
+    "doi": "10.3390/ma13122813",
+    "title": "Selective Laser Melting of Ti-6Al-4V: The Impact of Post-processing on the Tensile, Fatigue and Biological Properties for Medical Implant Applications",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7345457/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7345457.1/PMC7345457.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Yield Strength",
+    "difficulty": "低",
+    "abstract_sha256": "12f6c2e8139dfd44f63564941391ac01e64271f93545b1fed49ac168ab21d0ab",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 111,
+        "end": 118
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 310,
+        "end": 319
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 352,
+        "end": 375
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 488,
+        "end": 510
+      },
+      {
+        "topic": "process",
+        "term": "polishing",
+        "start": 537,
+        "end": 546
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 644,
+        "end": 651
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 656,
+        "end": 663
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 805,
+        "end": 819
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 811,
+        "end": 819
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 838,
+        "end": 854
+      },
+      {
+        "topic": "signal",
+        "term": "22.3 MPa",
+        "start": 914,
+        "end": 922
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 1084,
+        "end": 1093
+      }
+    ]
+  },
+  {
+    "id": "PMC11433536",
+    "doi": "10.3390/ma17184548",
+    "title": "Effects of Process Parameters and Process Defects on the Flexural Fatigue Life of Ti-6Al-4V Fabricated by Laser Powder Bed Fusion",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11433536/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11433536.1/PMC11433536.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "表 7 为疲劳模型拟合误差，排除",
+    "difficulty": "中",
+    "abstract_sha256": "c33b76ffdc040bd97daddee9ecef1c4756f8a546ddd73191ffbfaa2134690d56",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 27,
+        "end": 50
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 62,
+        "end": 71
+      },
+      {
+        "topic": "structure",
+        "term": "lack-of-fusion",
+        "start": 170,
+        "end": 184
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 223,
+        "end": 232
+      },
+      {
+        "topic": "structure",
+        "term": "pore",
+        "start": 278,
+        "end": 282
+      },
+      {
+        "topic": "method",
+        "term": "SEM",
+        "start": 394,
+        "end": 397
+      }
+    ]
+  },
+  {
+    "id": "PMC9413936",
+    "doi": "10.3390/ma15165787",
+    "title": "The Influence of Dimensions and Powder Recycling on the Roughness and Mechanical Properties of Ti-6Al-4V Parts Fabricated by Laser Powder Bed Fusion",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9413936/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9413936.1/PMC9413936.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Ultimate Tensile Strength",
+    "difficulty": "低",
+    "abstract_sha256": "633f3f3876fd1870701215e696524f1aa232d81074393d70e8d2a6caec3dba78",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 247,
+        "end": 256
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 283,
+        "end": 304
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 317,
+        "end": 324
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 433,
+        "end": 442
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 717,
+        "end": 724
+      },
+      {
+        "topic": "method",
+        "term": "fatigue tests",
+        "start": 736,
+        "end": 749
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 841,
+        "end": 864
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1097,
+        "end": 1113
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1105,
+        "end": 1113
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 1208,
+        "end": 1217
+      }
+    ]
+  },
+  {
+    "id": "PMC8125373",
+    "doi": "10.3390/ma14092278",
+    "title": "Influence of Powder Bed Temperature on the Microstructure and Mechanical Properties of Ti-6Al-4V Alloy Fabricated via Laser Powder Bed Fusion",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8125373/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8125373.1/PMC8125373.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "9ddaf4b479dbb4bfec004151f509fcce431013d4527e26de82f62d31f06c4b01",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 151,
+        "end": 162
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 163,
+        "end": 177
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 181,
+        "end": 190
+      },
+      {
+        "topic": "process",
+        "term": "Pre-heating",
+        "start": 219,
+        "end": 230
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 382,
+        "end": 403
+      },
+      {
+        "topic": "property",
+        "term": "densification",
+        "start": 537,
+        "end": 550
+      },
+      {
+        "topic": "signal",
+        "term": "400 °C",
+        "start": 649,
+        "end": 655
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1046,
+        "end": 1054
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 1063,
+        "end": 1072
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1097,
+        "end": 1113
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 1097,
+        "end": 1104
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 1118,
+        "end": 1132
+      }
+    ]
+  },
+  {
+    "id": "PMC5503397",
+    "doi": "10.3390/ma10030268",
+    "title": "Inducing Stable α + β Microstructures during Selective Laser Melting of Ti-6Al-4V Using Intensified Intrinsic Heat Treatments",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5503397/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5503397.1/PMC5503397.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "f934f74e0637364f7f17ef8eac9a516af8623ba97986b15d7f3f01d4b666c0ec",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 261,
+        "end": 270
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 495,
+        "end": 506
+      },
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 507,
+        "end": 522
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 602,
+        "end": 616
+      },
+      {
+        "topic": "process",
+        "term": "scanning strategy",
+        "start": 687,
+        "end": 704
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 719,
+        "end": 727
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 844,
+        "end": 852
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 853,
+        "end": 858
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 1030,
+        "end": 1037
+      }
+    ]
+  },
+  {
+    "id": "PMC9735680",
+    "doi": "10.3390/ma15238528",
+    "title": "Interface Characterization of Bimetallic Ti-6Al-4V/Ti2AlNb Structures Prepared by Selective Laser Melting",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735680/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9735680.1/PMC9735680.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 YS",
+    "difficulty": "中",
+    "abstract_sha256": "3ddc848924f3b5543db88101fa82f6283709cc338febfe5475a6b1301ea37810",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 291,
+        "end": 299
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 311,
+        "end": 320
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 343,
+        "end": 351
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 363,
+        "end": 372
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 613,
+        "end": 636
+      },
+      {
+        "topic": "process",
+        "term": "preheating",
+        "start": 694,
+        "end": 704
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 725,
+        "end": 734
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 740,
+        "end": 762
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 766,
+        "end": 772
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 788,
+        "end": 803
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 821,
+        "end": 830
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 845,
+        "end": 866
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 1188,
+        "end": 1195
+      }
+    ]
+  },
+  {
+    "id": "PMC5667009",
+    "doi": "10.3390/ma10101203",
+    "title": "Influence of Ultrasonic Surface Rolling on Microstructure and Wear Behavior of Selective Laser Melted Ti-6Al-4V Alloy",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5667009/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5667009.1/PMC5667009.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "c102c417d791e2b9af57c8ca9ed6ea5db336c71aafc56f06760ef1810c451220",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 91,
+        "end": 105
+      },
+      {
+        "topic": "property",
+        "term": "wear",
+        "start": 110,
+        "end": 114
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melted",
+        "start": 129,
+        "end": 151
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 152,
+        "end": 161
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscope",
+        "start": 255,
+        "end": 283
+      },
+      {
+        "topic": "structure",
+        "term": "pore",
+        "start": 398,
+        "end": 402
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 590,
+        "end": 596
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 712,
+        "end": 720
+      },
+      {
+        "topic": "process",
+        "term": "polished",
+        "start": 912,
+        "end": 920
+      }
+    ]
+  },
+  {
+    "id": "PMC7435934",
+    "doi": "10.3390/ma13153261",
+    "title": "Effects of Laser Shock Peening on Microstructure and Properties of Ti–6Al–4V Titanium Alloy Fabricated via Selective Laser Melting",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7435934/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7435934.1/PMC7435934.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 UTS",
+    "difficulty": "低",
+    "abstract_sha256": "118fdda872658bbc1efee4d88fbc05db929121ba79cf5dd3ce11787b84e663ca",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "peening",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 106,
+        "end": 120
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 133,
+        "end": 154
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 271,
+        "end": 280
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 318,
+        "end": 341
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 427,
+        "end": 442
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 609,
+        "end": 611
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 687,
+        "end": 692
+      },
+      {
+        "topic": "structure",
+        "term": "grains",
+        "start": 735,
+        "end": 741
+      },
+      {
+        "topic": "property",
+        "term": "compressive",
+        "start": 767,
+        "end": 778
+      },
+      {
+        "topic": "signal",
+        "term": "180 MPa",
+        "start": 829,
+        "end": 836
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1042,
+        "end": 1050
+      },
+      {
+        "topic": "property",
+        "term": "micro-hardness",
+        "start": 1055,
+        "end": 1069
+      }
+    ]
+  },
+  {
+    "id": "PMC5456986",
+    "doi": "10.3390/ma9120975",
+    "title": "Performance of High Layer Thickness in Selective Laser Melting of Ti6Al4V",
+    "year": 2016,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5456986/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5456986.1/PMC5456986.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Yield Stress",
+    "difficulty": "低",
+    "abstract_sha256": "316176526c9985e36c2d601f386f53f9149a052b5526c0b4801dc65787fff941",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 45,
+        "end": 68
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 78,
+        "end": 85
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 171,
+        "end": 182
+      },
+      {
+        "topic": "signal",
+        "term": "400 W",
+        "start": 186,
+        "end": 191
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 323,
+        "end": 332
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 474,
+        "end": 488
+      },
+      {
+        "topic": "signal",
+        "term": "40 mm/s",
+        "start": 495,
+        "end": 502
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 856,
+        "end": 863
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 935,
+        "end": 940
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 1274,
+        "end": 1283
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 1296,
+        "end": 1303
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 1426,
+        "end": 1440
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1432,
+        "end": 1440
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1451,
+        "end": 1467
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1473,
+        "end": 1483
+      },
+      {
+        "topic": "signal",
+        "term": "1050 MPa",
+        "start": 1488,
+        "end": 1496
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 1688,
+        "end": 1702
+      }
+    ]
+  },
+  {
+    "id": "PMC6765979",
+    "doi": "10.3390/ma12182876",
+    "title": "Solid-State Phase Transformations in Thermally Treated Ti–6Al–4V Alloy Fabricated via Laser Powder Bed Fusion",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6765979/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6765979.1/PMC6765979.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "43f47c8096912aa08a8a2e2087afb1811f630ed123fa3d8136c02cff791cbc27",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser Powder Bed Fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 83,
+        "end": 92
+      },
+      {
+        "topic": "method",
+        "term": "X-ray diffraction",
+        "start": 234,
+        "end": 251
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 472,
+        "end": 474
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 633,
+        "end": 640
+      },
+      {
+        "topic": "process",
+        "term": "anneal",
+        "start": 668,
+        "end": 674
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 804,
+        "end": 811
+      }
+    ]
+  },
+  {
+    "id": "PMC7558582",
+    "doi": "10.3390/ma13183967",
+    "title": "Slurry Erosion–Corrosion Characteristics of As-Built Ti-6Al-4V Manufactured by Selective Laser Melting",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7558582/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7558582.1/PMC7558582.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "c067d5e462ceab33335345f724326be10348ce3556d7028fd128a334e7e43506",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 20,
+        "end": 29
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 48,
+        "end": 57
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 74,
+        "end": 97
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 246,
+        "end": 259
+      }
+    ]
+  },
+  {
+    "id": "PMC8956888",
+    "doi": "10.1016/j.heliyon.2022.e09122",
+    "title": "Bioactive and antimicrobial macro-/micro-nanoporous selective laser melted Ti–6Al–4V alloy for biomedical applications",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956888/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8956888.1/PMC8956888.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "ac51148c8014adc6b4a601a2e5003306edc49a821266af0d893243bdaa9c2d1d",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 458,
+        "end": 467
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 534,
+        "end": 539
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 566,
+        "end": 589
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 699,
+        "end": 714
+      }
+    ]
+  },
+  {
+    "id": "PMC10611763",
+    "doi": "10.1038/s41598-023-45258-1",
+    "title": "Understanding the hot isostatic pressing effectiveness of laser powder bed fusion Ti-6Al-4V by in-situ X-ray imaging and diffraction experiments",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611763/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10611763.1/PMC10611763.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "301fd475a428769fe2b960e8f3e1d859737b4365ffaefe6545b86a2dc1342c74",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Hot Isostatic Pressure",
+        "start": 45,
+        "end": 67
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 87,
+        "end": 110
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 124,
+        "end": 133
+      },
+      {
+        "topic": "property",
+        "term": "densification",
+        "start": 185,
+        "end": 198
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 245,
+        "end": 251
+      },
+      {
+        "topic": "method",
+        "term": "Tomography",
+        "start": 349,
+        "end": 359
+      }
+    ]
+  },
+  {
+    "id": "PMC9880387",
+    "doi": "10.1016/j.dib.2023.108911",
+    "title": "Dataset of process-structure-property feature relationship for laser powder bed fusion additive manufactured Ti-6Al-4V material.",
+    "year": 2023,
+    "type": "数据论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880387/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9880387.1/PMC9880387.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 8 表头或行名含 Yield strength",
+    "difficulty": "低",
+    "abstract_sha256": "aed0b94ee2b3a730b854075079c79cfec6c0098d320e4e33e79a24bdc0cac045",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 53,
+        "end": 62
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 93,
+        "end": 116
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 213,
+        "end": 224
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 235,
+        "end": 249
+      },
+      {
+        "topic": "structure",
+        "term": "lack of fusion",
+        "start": 367,
+        "end": 381
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 482,
+        "end": 490
+      },
+      {
+        "topic": "method",
+        "term": "tomography",
+        "start": 513,
+        "end": 523
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 665,
+        "end": 670
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 776,
+        "end": 785
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 861,
+        "end": 874
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 917,
+        "end": 924
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 926,
+        "end": 940
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 932,
+        "end": 940
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 951,
+        "end": 967
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 951,
+        "end": 958
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 969,
+        "end": 979
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1006,
+        "end": 1014
+      }
+    ]
+  },
+  {
+    "id": "PMC5455917",
+    "doi": "10.3390/ma7064803",
+    "title": "Manufacturing and Characterization of Ti6Al4V Lattice Components Manufactured by Selective Laser Melting",
+    "year": 2014,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5455917/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5455917.1/PMC5455917.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 HV0.3",
+    "difficulty": "低",
+    "abstract_sha256": "a00efd8a70c85d717d5222a831e3ce7520d14e054b0e64697f7ce63f8dfc6ba2",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 42,
+        "end": 65
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 87,
+        "end": 94
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 101,
+        "end": 108
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 395,
+        "end": 404
+      },
+      {
+        "topic": "property",
+        "term": "micro-hardness",
+        "start": 410,
+        "end": 424
+      },
+      {
+        "topic": "method",
+        "term": "compression tests",
+        "start": 453,
+        "end": 470
+      },
+      {
+        "topic": "property",
+        "term": "compression",
+        "start": 453,
+        "end": 464
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 523,
+        "end": 531
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 642,
+        "end": 658
+      }
+    ]
+  },
+  {
+    "id": "PMC10972332",
+    "doi": "10.3390/mi15030348",
+    "title": "Surface Roughness of Interior Fine Flow Channels in Selective Laser Melted Ti-6Al-4V Alloy Components",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972332/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10972332.1/PMC10972332.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "14bf7538ade95a2ebdcea6e63105f88febb3fc98123957796aa8e487b7c61766",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 50,
+        "end": 59
+      },
+      {
+        "topic": "process",
+        "term": "SLM",
+        "start": 63,
+        "end": 66
+      },
+      {
+        "topic": "material",
+        "term": "TC4",
+        "start": 275,
+        "end": 278
+      },
+      {
+        "topic": "method",
+        "term": "machine learning",
+        "start": 305,
+        "end": 321
+      },
+      {
+        "topic": "process",
+        "term": "scan speed",
+        "start": 475,
+        "end": 485
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 490,
+        "end": 501
+      },
+      {
+        "topic": "structure",
+        "term": "melt pools",
+        "start": 771,
+        "end": 781
+      }
+    ]
+  },
+  {
+    "id": "PMC6428353",
+    "doi": "10.1007/s11665-018-3477-5",
+    "title": "Processing Parameter Effects on Residual Stress and Mechanical Properties of Selective Laser Melted Ti6Al4V",
+    "year": 2018,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428353/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6428353.1/PMC6428353.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "29de7d0a66d5727114ec1380453c850b12cc194c6d95e0f05d62953eb285bacd",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 114,
+        "end": 129
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 199,
+        "end": 206
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 216,
+        "end": 227
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 228,
+        "end": 242
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 292,
+        "end": 301
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 362,
+        "end": 377
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 501,
+        "end": 522
+      },
+      {
+        "topic": "process",
+        "term": "energy density",
+        "start": 829,
+        "end": 843
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1059,
+        "end": 1069
+      },
+      {
+        "topic": "method",
+        "term": "finite element",
+        "start": 1267,
+        "end": 1281
+      }
+    ]
+  },
+  {
+    "id": "PMC13413037",
+    "doi": "10.3390/ma19143049",
+    "title": "Laser Powder Bed Fusion Processing of Ti-6Al-4V Powders with Offsize and Wide Particle Size Distributions—Process Optimization",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13413037/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13413037.1/PMC13413037.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 5 表头或行名含 Hardness",
+    "difficulty": "低",
+    "abstract_sha256": "68ddff1e662b827142c5e376e976ac99621c56d590cfb0a8b976f069657ea6bb",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 305,
+        "end": 328
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 359,
+        "end": 368
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 767,
+        "end": 775
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 781,
+        "end": 790
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 935,
+        "end": 943
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 945,
+        "end": 959
+      },
+      {
+        "topic": "process",
+        "term": "HIP",
+        "start": 1633,
+        "end": 1636
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 1933,
+        "end": 1938
+      }
+    ]
+  },
+  {
+    "id": "PMC11052529",
+    "doi": "10.3390/ma17081929",
+    "title": "In Situ Microstructure Modification Using a Layerwise Surface-Preheating Laser Scan of Ti-6Al-4V during Laser Powder Bed Fusion",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11052529/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11052529.1/PMC11052529.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "eed900565cf149fb95b9a7b35f09fb098beda2ec9e71c5403a6d91722c4da737",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 56,
+        "end": 60
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 65,
+        "end": 74
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 151,
+        "end": 158
+      },
+      {
+        "topic": "process",
+        "term": "preheat",
+        "start": 293,
+        "end": 300
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 494,
+        "end": 508
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 881,
+        "end": 886
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 1085,
+        "end": 1092
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 1182,
+        "end": 1191
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1352,
+        "end": 1360
+      }
+    ]
+  },
+  {
+    "id": "PMC7200685",
+    "doi": "10.1038/s41598-020-63281-4",
+    "title": "Computational Assessment of Thermokinetics and Associated Microstructural Evolution in Laser Powder Bed Fusion Manufacturing of Ti6Al4V Alloy",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7200685/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7200685.1/PMC7200685.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "45f6683bb4ee699f41be1681e0a11e0cdb95bc8ffa8b08183cddd62cd492b987",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 42,
+        "end": 57
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 80,
+        "end": 103
+      },
+      {
+        "topic": "method",
+        "term": "finite element",
+        "start": 502,
+        "end": 516
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 610,
+        "end": 617
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 900,
+        "end": 911
+      },
+      {
+        "topic": "structure",
+        "term": "texture",
+        "start": 932,
+        "end": 939
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 1165,
+        "end": 1170
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscopy",
+        "start": 1244,
+        "end": 1272
+      }
+    ]
+  },
+  {
+    "id": "PMC11722556",
+    "doi": "10.3390/ma18010006",
+    "title": "Cost-Effective Laser Powder Bed Fusion of Ti-6Al-4V Grade 5: The Effect of Expanding Powder Size Distribution on Mechanical Performance",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11722556/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11722556.1/PMC11722556.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 yield strength",
+    "difficulty": "低",
+    "abstract_sha256": "bea0cc8d609efbcbed6b1229195640707a41a8303c6d218cc4bca1ed73168cd2",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 93,
+        "end": 102
+      },
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 122,
+        "end": 126
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 208,
+        "end": 229
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 385,
+        "end": 393
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 403,
+        "end": 410
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 411,
+        "end": 425
+      },
+      {
+        "topic": "property",
+        "term": "compressive",
+        "start": 435,
+        "end": 446
+      }
+    ]
+  },
+  {
+    "id": "PMC8269598",
+    "doi": "10.3390/ma14133603",
+    "title": "Directionally-Dependent Mechanical Properties of Ti6Al4V Manufactured by Electron Beam Melting (EBM) and Selective Laser Melting (SLM)",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8269598/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8269598.1/PMC8269598.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Yield Strength",
+    "difficulty": "高",
+    "abstract_sha256": "22671f56f08288bad200767ea498d654ba0a6e743111045e7c066348253adc65",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 20,
+        "end": 41
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 45,
+        "end": 52
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 204,
+        "end": 227
+      },
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 443,
+        "end": 458
+      },
+      {
+        "topic": "structure",
+        "term": "α′",
+        "start": 519,
+        "end": 521
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 653,
+        "end": 662
+      },
+      {
+        "topic": "property",
+        "term": "Tensile strength",
+        "start": 776,
+        "end": 792
+      },
+      {
+        "topic": "property",
+        "term": "Tensile",
+        "start": 776,
+        "end": 783
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 784,
+        "end": 792
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 955,
+        "end": 964
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1126,
+        "end": 1134
+      }
+    ]
+  },
+  {
+    "id": "PMC7999427",
+    "doi": "10.3390/ma14061400",
+    "title": "Modelling the Variability and the Anisotropic Behaviour of Crack Growth in SLM Ti-6Al-4V",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7999427/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7999427.1/PMC7999427.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 ∆Kthr",
+    "difficulty": "中",
+    "abstract_sha256": "796c29d1e7cb07a77840dde32ec81e36ee4238e589c0284e7ecda2f49c4eff2a",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 442,
+        "end": 451
+      },
+      {
+        "topic": "process",
+        "term": "SLM",
+        "start": 499,
+        "end": 502
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 638,
+        "end": 653
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 1222,
+        "end": 1229
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1255,
+        "end": 1263
+      }
+    ]
+  },
+  {
+    "id": "PMC12295017",
+    "doi": "10.3390/jfb16070230",
+    "title": "The Impact of As-Built Surface Characteristics of Selective-Laser-Melted Ti-6Al-4V on Early Osteoblastic Response for Potential Dental Applications",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12295017/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12295017.1/PMC12295017.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "dead3ebbf7dae915e709b4f5f43c753d930a693aecac8bd50476e0e94e5e6309",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 41,
+        "end": 64
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 112,
+        "end": 119
+      },
+      {
+        "topic": "process",
+        "term": "Energy Density",
+        "start": 262,
+        "end": 276
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 326,
+        "end": 340
+      },
+      {
+        "topic": "structure",
+        "term": "textures",
+        "start": 373,
+        "end": 381
+      },
+      {
+        "topic": "signal",
+        "term": "100 W",
+        "start": 473,
+        "end": 478
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 525,
+        "end": 534
+      }
+    ]
+  },
+  {
+    "id": "PMC5344552",
+    "doi": "10.3390/ma10010035",
+    "title": "Customized a Ti6Al4V Bone Plate for Complex Pelvic Fracture by Selective Laser Melting",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344552/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5344552.1/PMC5344552.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Ultimate Tensile Strength",
+    "difficulty": "低",
+    "abstract_sha256": "9659164b9efabfae51a5ca6c6fb78505a97047d236b9f38ad9e47d3cd8c28c77",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 176,
+        "end": 199
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 318,
+        "end": 332
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 747,
+        "end": 756
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 769,
+        "end": 784
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 929,
+        "end": 937
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 970,
+        "end": 986
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 970,
+        "end": 977
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 978,
+        "end": 986
+      },
+      {
+        "topic": "signal",
+        "term": "1100 MPa",
+        "start": 995,
+        "end": 1003
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 1005,
+        "end": 1019
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1043,
+        "end": 1053
+      }
+    ]
+  },
+  {
+    "id": "PMC12430090",
+    "doi": "10.3390/ma18174177",
+    "title": "Polar Cryogenic Impact Behavior of Selective Laser Melted Ti-6Al-4V Alloy: Effects of Scanning Strategies and Notch Orientation",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12430090/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12430090.1/PMC12430090.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 题注含 impact energy",
+    "difficulty": "中",
+    "abstract_sha256": "93f92d3e8e008e70d28fce937ae994424ab05ca3eaef8ca3c37ec54fbfb80698",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 16,
+        "end": 37
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 41,
+        "end": 64
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 81,
+        "end": 90
+      },
+      {
+        "topic": "process",
+        "term": "scanning strategies",
+        "start": 217,
+        "end": 236
+      },
+      {
+        "topic": "signal",
+        "term": "60 °C",
+        "start": 410,
+        "end": 415
+      },
+      {
+        "topic": "structure",
+        "term": "interfacial",
+        "start": 1097,
+        "end": 1108
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1117,
+        "end": 1125
+      },
+      {
+        "topic": "property",
+        "term": "ductile",
+        "start": 1319,
+        "end": 1326
+      }
+    ]
+  },
+  {
+    "id": "PMC12608206",
+    "doi": "10.3390/ma18215056",
+    "title": "Proportional Multiaxial Fatigue Behavior and Life Prediction of Laser Powder Bed Fusion Ti-6Al-4V with Critical Plane-Based Building Direction Variations",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12608206/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12608206.1/PMC12608206.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 Tensile Strength",
+    "difficulty": "中",
+    "abstract_sha256": "b218737da1f3f3d57f351a54badbcb4247f8ebec4bf784090f605e11a2d2fbe0",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 247,
+        "end": 254
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 292,
+        "end": 301
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 539,
+        "end": 547
+      },
+      {
+        "topic": "structure",
+        "term": "lack-of-fusion",
+        "start": 796,
+        "end": 810
+      }
+    ]
+  },
+  {
+    "id": "PMC9656971",
+    "doi": "10.3390/ma15217585",
+    "title": "Numerical Simulation in the Melt Pool Evolution of Laser Powder Bed Fusion Process for Ti6Al4V",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9656971/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9656971.1/PMC9656971.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "7328df4d4f6e598a0776cf2e2c76713f5d801ffa50ff13dd4de2c7f5429699cc",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 27,
+        "end": 36
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 44,
+        "end": 53
+      },
+      {
+        "topic": "method",
+        "term": "simulation",
+        "start": 653,
+        "end": 663
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 709,
+        "end": 720
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 725,
+        "end": 739
+      },
+      {
+        "topic": "property",
+        "term": "temperature distribution",
+        "start": 1519,
+        "end": 1543
+      },
+      {
+        "topic": "process",
+        "term": "L-PBF",
+        "start": 1727,
+        "end": 1732
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 1744,
+        "end": 1751
+      }
+    ]
+  },
+  {
+    "id": "PMC10301914",
+    "doi": "10.3390/ma16124341",
+    "title": "Nano-Mechanical Behavior of Ti6Al4V Alloy Manufactured Using Laser Powder Bed Fusion",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301914/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10301914.1/PMC10301914.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Nano-Hardness",
+    "difficulty": "低",
+    "abstract_sha256": "4468744f877cd3b058978039a6886cea6c64a45617ff16f617ab21440b31a823",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 4,
+        "end": 18
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 22,
+        "end": 29
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 56,
+        "end": 79
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 127,
+        "end": 141
+      },
+      {
+        "topic": "property",
+        "term": "mechanical behavior",
+        "start": 180,
+        "end": 199
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 340,
+        "end": 349
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 514,
+        "end": 525
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 526,
+        "end": 540
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 771,
+        "end": 779
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 831,
+        "end": 838
+      }
+    ]
+  },
+  {
+    "id": "PMC6594992",
+    "doi": "10.1038/s41598-019-45696-w",
+    "title": "Investigation into using resonant frequency measurements to predict the mechanical properties of Ti-6Al-4V manufactured by selective laser melting",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594992/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6594992.1/PMC6594992.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 UTS",
+    "difficulty": "低",
+    "abstract_sha256": "219b7a2838693d3603c2a594e5ed2c434e515247a71ebae2f9525839f8b5e56b",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 222,
+        "end": 243
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 247,
+        "end": 256
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 273,
+        "end": 296
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 626,
+        "end": 636
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 752,
+        "end": 759
+      },
+      {
+        "topic": "property",
+        "term": "yield strength",
+        "start": 761,
+        "end": 775
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 767,
+        "end": 775
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 801,
+        "end": 817
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 801,
+        "end": 808
+      }
+    ]
+  },
+  {
+    "id": "PMC13027919",
+    "doi": "10.3390/ma19061049",
+    "title": "Microstructural Evolution and Mechanical Properties of LPBF Ti-6Al-4V with Different Process Parameters",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13027919/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13027919.1/PMC13027919.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "bccf4c311918b4d0a93b920b580d453ea35944a3d73e7648b48b405e19ca03e3",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 58,
+        "end": 62
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 63,
+        "end": 72
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 96,
+        "end": 107
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 109,
+        "end": 123
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 282,
+        "end": 297
+      },
+      {
+        "topic": "structure",
+        "term": "texture",
+        "start": 581,
+        "end": 588
+      },
+      {
+        "topic": "method",
+        "term": "SEM",
+        "start": 629,
+        "end": 632
+      },
+      {
+        "topic": "method",
+        "term": "EBSD",
+        "start": 634,
+        "end": 638
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 640,
+        "end": 653
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 681,
+        "end": 696
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 758,
+        "end": 763
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 776,
+        "end": 778
+      }
+    ]
+  },
+  {
+    "id": "PMC7589971",
+    "doi": "10.3390/ma13204666",
+    "title": "Wetting Kinetics and Microstructure Analysis of BNi2 Filler Metal over Selective Laser Melted Ti-6Al-4V Substrate",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589971/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7589971.1/PMC7589971.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "545f9fa0f31c3bdfa6b74f51beaf243af2f3ae42f6b48f2305dca638bd96cfe8",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "wetting",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "topic": "process",
+        "term": "selective laser-melted",
+        "start": 62,
+        "end": 84
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 85,
+        "end": 94
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 749,
+        "end": 758
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 815,
+        "end": 817
+      }
+    ]
+  },
+  {
+    "id": "PMC12113634",
+    "doi": "10.3390/ma18102314",
+    "title": "Simulation Study on the Impact of Melt Track Overlap Rate on the Forming Result During the Selective Laser Melting of Ti-6Al-4V Alloy",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12113634/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12113634.1/PMC12113634.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "8a60dddf0bcfbebf4d799b59730cd359446f1cb408b34b3248e79d7b18f7ec48",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 62,
+        "end": 85
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 153,
+        "end": 162
+      },
+      {
+        "topic": "method",
+        "term": "simulation",
+        "start": 318,
+        "end": 328
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 506,
+        "end": 511
+      },
+      {
+        "topic": "property",
+        "term": "densification",
+        "start": 531,
+        "end": 544
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 885,
+        "end": 890
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 933,
+        "end": 940
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 1054,
+        "end": 1075
+      },
+      {
+        "topic": "property",
+        "term": "temperature field",
+        "start": 1240,
+        "end": 1257
+      }
+    ]
+  },
+  {
+    "id": "PMC13608174",
+    "doi": "10.3390/ma19183973",
+    "title": "Volumetric Infiltration of Brushite and Monetite Cements into Laser Powder Bed Fusion Ti-6Al-4V Lattices: A Feasibility Study of Lattice Geometry and Cement Formulation",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13608174/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13608174.1/PMC13608174.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "7e3dabde37a386da18bc256e9cf759889bb97166913e697103f75a0d219b3983",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 399,
+        "end": 406
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 500,
+        "end": 523
+      },
+      {
+        "topic": "structure",
+        "term": "porous",
+        "start": 553,
+        "end": 559
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 560,
+        "end": 569
+      },
+      {
+        "topic": "method",
+        "term": "X-ray diffraction",
+        "start": 905,
+        "end": 922
+      },
+      {
+        "topic": "method",
+        "term": "tomography",
+        "start": 998,
+        "end": 1008
+      }
+    ]
+  },
+  {
+    "id": "PMC13764762",
+    "doi": "10.3390/ma19214575",
+    "title": "Understanding Spatter and Its Spatial Variations in Laser Powder Bed Fusion of Ti6Al4V",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764762/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13764762.1/PMC13764762.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "表 1–3 为研究方法、粉末和工艺参数",
+    "difficulty": "中",
+    "abstract_sha256": "bcc15f2fa0bfa78a9e22aa418e25e390d02447ff908dfec678d425ba0542e853",
+    "cues": [
+      {
+        "topic": "method",
+        "term": "tomography",
+        "start": 43,
+        "end": 53
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 113,
+        "end": 120
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 617,
+        "end": 640
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 971,
+        "end": 980
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 1207,
+        "end": 1214
+      }
+    ]
+  },
+  {
+    "id": "PMC11242932",
+    "doi": "10.3390/ma17133322",
+    "title": "Comparison on the Electrochemical Corrosion Behavior of Ti6Al4V Alloys Fabricated by Laser Powder Bed Fusion and Casting",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11242932/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11242932.1/PMC11242932.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "e0df95288c5c7c9a028496a1c0a6b6440184a4990835f4249404097d2124eb91",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 108,
+        "end": 123
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 154,
+        "end": 163
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 274,
+        "end": 281
+      },
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 330,
+        "end": 334
+      },
+      {
+        "topic": "structure",
+        "term": "α′",
+        "start": 465,
+        "end": 467
+      },
+      {
+        "topic": "structure",
+        "term": "columnar prior",
+        "start": 486,
+        "end": 500
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 600,
+        "end": 605
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 848,
+        "end": 856
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 1023,
+        "end": 1039
+      }
+    ]
+  },
+  {
+    "id": "PMC10707232",
+    "doi": "10.3390/ma16237341",
+    "title": "Microstructural Characteristics and Material Failure Mechanism of SLM Ti-6Al-4V-Zn Alloy",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10707232/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10707232.1/PMC10707232.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "e797a6d881d516debd8ea1d0960229f4049237dabd33f1ef41257dc448476b09",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 62,
+        "end": 85
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 103,
+        "end": 112
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 197,
+        "end": 205
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 210,
+        "end": 219
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 249,
+        "end": 263
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 268,
+        "end": 289
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 327,
+        "end": 341
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 558,
+        "end": 567
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 721,
+        "end": 728
+      }
+    ]
+  },
+  {
+    "id": "PMC6778933",
+    "doi": "10.1155/2019/3212594",
+    "title": "A Further Analysis on Ti6Al4V Lattice Structures Manufactured by Selective Laser Melting",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6778933/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6778933.1/PMC6778933.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Young's modulus",
+    "difficulty": "中",
+    "abstract_sha256": "ba1f31f653147dc948fb505945b9d166181581842f86cd74de23a81ac3a3eb64",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 122,
+        "end": 129
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 144,
+        "end": 151
+      },
+      {
+        "topic": "structure",
+        "term": "porous",
+        "start": 277,
+        "end": 283
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 539,
+        "end": 560
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 966,
+        "end": 973
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 1001,
+        "end": 1024
+      }
+    ]
+  },
+  {
+    "id": "PMC11173499",
+    "doi": "10.3390/ma17112639",
+    "title": "Influence of Pre- and Post-Contouring Strategies to Downskin Sloped Surfaces in Laser Powder-Bed Fusion (L-PBF) Additive Manufacturing",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11173499/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11173499.1/PMC11173499.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "6 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "7cf5d4c4ae3536d02f7c4af5814afbe8f05e8beae4d63cc5f05c85336421d3bb",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "L-PBF",
+        "start": 62,
+        "end": 67
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 543,
+        "end": 550
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 827,
+        "end": 836
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 1103,
+        "end": 1114
+      },
+      {
+        "topic": "process",
+        "term": "scan speed",
+        "start": 1126,
+        "end": 1136
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 1144,
+        "end": 1153
+      }
+    ]
+  },
+  {
+    "id": "PMC5456486",
+    "doi": "10.3390/ma9020106",
+    "title": "Fatigue of Ti6Al4V Structural Health Monitoring Systems Produced by Selective Laser Melting",
+    "year": 2016,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5456486/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5456486.1/PMC5456486.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 题注含 mechanical properties",
+    "difficulty": "中",
+    "abstract_sha256": "12cf2101807f0b4bd06414d2544abafb1a470b742b275e7da247d131e81ad7ea",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "property",
+        "term": "residual stresses",
+        "start": 209,
+        "end": 226
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 239,
+        "end": 247
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 398,
+        "end": 405
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 419,
+        "end": 428
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 1105,
+        "end": 1112
+      },
+      {
+        "topic": "method",
+        "term": "fatigue tests",
+        "start": 1284,
+        "end": 1297
+      },
+      {
+        "topic": "method",
+        "term": "finite element",
+        "start": 1437,
+        "end": 1451
+      }
+    ]
+  },
+  {
+    "id": "PMC5472560",
+    "doi": "10.1038/s41598-017-03761-2",
+    "title": "Real-time monitoring of laser powder bed fusion process using high-speed X-ray imaging and diffraction",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472560/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5472560.1/PMC5472560.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "66f7fe9c06ee42a3e7da51663e19131c07eca7cd0721d2d62e6af0d174834520",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 98,
+        "end": 121
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 140,
+        "end": 149
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 277,
+        "end": 286
+      },
+      {
+        "topic": "structure",
+        "term": "pore",
+        "start": 456,
+        "end": 460
+      }
+    ]
+  },
+  {
+    "id": "PMC11434085",
+    "doi": "10.3390/ma17184667",
+    "title": "On the Creation of a Material Bond between L-PBF-Manufactured AZ91 and Ti-6Al-4V Components in the Context of Medical Applications",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434085/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11434085.1/PMC11434085.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "228b825630435f3d259a5c5579b1129bcf01c5204eb523c80bcd10806edecbcf",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 85,
+        "end": 94
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 208,
+        "end": 217
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 243,
+        "end": 251
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 824,
+        "end": 847
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 1033,
+        "end": 1047
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 1169,
+        "end": 1191
+      }
+    ]
+  },
+  {
+    "id": "PMC5481335",
+    "doi": "10.1038/s41598-017-04237-z",
+    "title": "Metal vapor micro-jet controls material redistribution in laser powder bed fusion additive manufacturing",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5481335/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5481335.1/PMC5481335.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "cc62b461a95514c8c8363572739c9728d9b41c0cd089c81426b37eb8db4bd3d5",
+    "cues": [
+      {
+        "topic": "method",
+        "term": "finite element",
+        "start": 40,
+        "end": 54
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 197,
+        "end": 206
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 291,
+        "end": 314
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 816,
+        "end": 825
+      }
+    ]
+  },
+  {
+    "id": "PMC12526433",
+    "doi": "10.3390/ma18194468",
+    "title": "Coefficient of Thermal Expansion of AlSi10Mg, 316L Stainless Steel and Ti6Al4V Alloys Made with Laser Powder Bed Fusion",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12526433/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12526433.1/PMC12526433.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "高",
+    "abstract_sha256": "ab11281ca200acc31518e942cc0c8877993de7f5fa4a267b60478bbbae9ddec7",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 79,
+        "end": 83
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 131,
+        "end": 140
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 178,
+        "end": 189
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 191,
+        "end": 205
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 211,
+        "end": 220
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 306,
+        "end": 314
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 327,
+        "end": 334
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 449,
+        "end": 463
+      },
+      {
+        "topic": "signal",
+        "term": "100 W",
+        "start": 551,
+        "end": 556
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 924,
+        "end": 929
+      }
+    ]
+  },
+  {
+    "id": "PMC13765405",
+    "doi": "10.3390/ma19214752",
+    "title": "Mechanical and Fatigue Properties of a Laser Powder Bed Fusion Ti6Al4V Alloy: A Review",
+    "year": 2026,
+    "type": "综述",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13765405/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13765405.1/PMC13765405.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 E [GPa]",
+    "difficulty": "高",
+    "abstract_sha256": "ed5772c7654645ffd3a8850b50360a0d6914fa47b8ae33ad7fd5f096a528bca5",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser Powder Bed Fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 68,
+        "end": 75
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 121,
+        "end": 128
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 276,
+        "end": 290
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 292,
+        "end": 307
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 309,
+        "end": 315
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 690,
+        "end": 698
+      },
+      {
+        "topic": "method",
+        "term": "numerical modelling",
+        "start": 903,
+        "end": 922
+      }
+    ]
+  },
+  {
+    "id": "PMC8481248",
+    "doi": "10.1038/s41598-021-98631-3",
+    "title": "Influence of relative density on quasi-static and fatigue failure of lattice structures in Ti6Al4V produced by laser powder bed fusion",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481248/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8481248.1/PMC8481248.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "表 2 含 0.2% 偏移应力与应变",
+    "difficulty": "中",
+    "abstract_sha256": "d0ec3b07b1cff933fd364ec68b1bd40194e9bd6a3865a8fcefdbcb22b9a5ff97",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "Lattice",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 145,
+        "end": 166
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 280,
+        "end": 296
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 345,
+        "end": 352
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 609,
+        "end": 632
+      },
+      {
+        "topic": "property",
+        "term": "stiffness",
+        "start": 748,
+        "end": 757
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 762,
+        "end": 770
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 886,
+        "end": 893
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 1299,
+        "end": 1321
+      }
+    ]
+  },
+  {
+    "id": "PMC8585259",
+    "doi": "10.3390/ma14216276",
+    "title": "The Low-Cycle Fatigue Behavior, Failure Mechanism and Prediction of SLM Ti-6Al-4V Alloy with Different Heat Treatment Methods",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8585259/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8585259.1/PMC8585259.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Elastic modulus",
+    "difficulty": "低",
+    "abstract_sha256": "c80a817451ef9f07b80d45fd4897bf564662f6838144426e3e5e018392c0ade1",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 90,
+        "end": 98
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 141,
+        "end": 150
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 318,
+        "end": 325
+      },
+      {
+        "topic": "method",
+        "term": "tensile testing",
+        "start": 391,
+        "end": 406
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 391,
+        "end": 398
+      },
+      {
+        "topic": "process",
+        "term": "heat treated",
+        "start": 457,
+        "end": 469
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 512,
+        "end": 534
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 601,
+        "end": 616
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscopy",
+        "start": 823,
+        "end": 851
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 1024,
+        "end": 1040
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 1232,
+        "end": 1246
+      }
+    ]
+  },
+  {
+    "id": "PMC12029091",
+    "doi": "10.3390/ma18081803",
+    "title": "Influence of Nb Addition on the Microstructure and Mechanical Properties of Laser Powder Bed Fusion-Fabricated Ti6Al4V Alloy",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029091/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12029091.1/PMC12029091.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "9b2ea83da939af3763b65f519f2b9d8defb27249227389555e6b026bd2ee53d6",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 26,
+        "end": 33
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 45,
+        "end": 68
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 103,
+        "end": 119
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 103,
+        "end": 110
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 111,
+        "end": 119
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 194,
+        "end": 203
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 218,
+        "end": 239
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 819,
+        "end": 833
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 1030,
+        "end": 1032
+      },
+      {
+        "topic": "signal",
+        "term": "1181 MPa",
+        "start": 1334,
+        "end": 1342
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 1389,
+        "end": 1399
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 1590,
+        "end": 1597
+      }
+    ]
+  },
+  {
+    "id": "PMC7557585",
+    "doi": "10.3390/ma13183940",
+    "title": "Effect of Laser Rescanning on the Characteristics and Residual Stress of Selective Laser Melted Titanium Ti6Al4V Alloy",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557585/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7557585.1/PMC7557585.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "5aa011a2e860632ee27a3e22211f9a53ed741daa729006836a9e86be92f75875",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 152,
+        "end": 175
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 350,
+        "end": 366
+      },
+      {
+        "topic": "property",
+        "term": "hardness",
+        "start": 368,
+        "end": 376
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 382,
+        "end": 396
+      },
+      {
+        "topic": "process",
+        "term": "scanning strategies",
+        "start": 566,
+        "end": 585
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 593,
+        "end": 608
+      },
+      {
+        "topic": "signal",
+        "term": "322 MPa",
+        "start": 897,
+        "end": 904
+      }
+    ]
+  },
+  {
+    "id": "PMC8367833",
+    "doi": "10.1016/j.bioactmat.2021.05.025",
+    "title": "Porous tantalum structure integrated on Ti6Al4V base by Laser Powder Bed Fusion for enhanced bony-ingrowth implants: In vitro and in vivo validation",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8367833/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8367833.1/PMC8367833.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 2 表头或行名含 Elasticity modulus",
+    "difficulty": "中",
+    "abstract_sha256": "ea6dc953773c4b343e24f12ad65bd6d9289ba9e9f46fc7e6e6fe27bdcf6764f0",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 38,
+        "end": 45
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 337,
+        "end": 346
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 347,
+        "end": 355
+      },
+      {
+        "topic": "structure",
+        "term": "porous",
+        "start": 370,
+        "end": 376
+      },
+      {
+        "topic": "process",
+        "term": "Laser Powder Bed Fusion",
+        "start": 427,
+        "end": 450
+      },
+      {
+        "topic": "signal",
+        "term": "447.5 MPa",
+        "start": 684,
+        "end": 693
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 1044,
+        "end": 1051
+      }
+    ]
+  },
+  {
+    "id": "PMC8867574",
+    "doi": "10.1021/acsomega.1c06246",
+    "title": "Effects of Process Parameters on the Corrosion Resistance and Biocompatibility of Ti6Al4V Parts Fabricated by Selective Laser Melting",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867574/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8867574.1/PMC8867574.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "d298e2399a9b3870e393a7048e509073848ebb4ad66119367a8a8e04a260361e",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 31,
+        "end": 40
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 82,
+        "end": 89
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 110,
+        "end": 133
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 391,
+        "end": 405
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 411,
+        "end": 422
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 557,
+        "end": 571
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 576,
+        "end": 583
+      },
+      {
+        "topic": "signal",
+        "term": "1100 mm/s",
+        "start": 1027,
+        "end": 1036
+      },
+      {
+        "topic": "signal",
+        "term": "280 W",
+        "start": 1060,
+        "end": 1065
+      }
+    ]
+  },
+  {
+    "id": "PMC9267508",
+    "doi": "10.3390/ma15134473",
+    "title": "Microstructure and Electrochemical Behavior of a 3D-Printed Ti-6Al-4V Alloy",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267508/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9267508.1/PMC9267508.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "高",
+    "abstract_sha256": "c1253298e7191a319ac50292d1cd600837f694d950e7c1e640bec0f90de40e3e",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 330,
+        "end": 351
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 355,
+        "end": 364
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 423,
+        "end": 446
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 527,
+        "end": 536
+      },
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 858,
+        "end": 873
+      },
+      {
+        "topic": "structure",
+        "term": "equiaxed",
+        "start": 900,
+        "end": 908
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 909,
+        "end": 914
+      },
+      {
+        "topic": "structure",
+        "term": "martensitic",
+        "start": 1022,
+        "end": 1033
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 1045,
+        "end": 1053
+      },
+      {
+        "topic": "structure",
+        "term": "interfaces",
+        "start": 1275,
+        "end": 1285
+      }
+    ]
+  },
+  {
+    "id": "PMC6954014",
+    "doi": "10.1007/s11837-017-2661-7",
+    "title": "Using Laser Ultrasound to Detect Subsurface Defects in Metal Laser Powder Bed Fusion Components",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6954014/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6954014.1/PMC6954014.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "93e4ba1ddce5db09e45abf99bcf6592939a2e0441458f52e141923c6b2606267",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 669,
+        "end": 676
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 680,
+        "end": 689
+      },
+      {
+        "topic": "method",
+        "term": "tomography",
+        "start": 753,
+        "end": 763
+      }
+    ]
+  },
+  {
+    "id": "PMC7642809",
+    "doi": "10.1016/j.dib.2020.106443",
+    "title": "Single tracks data obtained by selective laser melting of Ti6Al4V with a small laser spot diameter",
+    "year": 2020,
+    "type": "数据论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7642809/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7642809.1/PMC7642809.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "ba04dd40ff862d857cb707085df92bb27ea92b0f9ed40a9f62b1e538c1eec5d0",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 100,
+        "end": 123
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 477,
+        "end": 488
+      },
+      {
+        "topic": "process",
+        "term": "scan speed",
+        "start": 493,
+        "end": 503
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 584,
+        "end": 591
+      },
+      {
+        "topic": "method",
+        "term": "SEM",
+        "start": 613,
+        "end": 616
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 737,
+        "end": 752
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 766,
+        "end": 779
+      }
+    ]
+  },
+  {
+    "id": "PMC11259684",
+    "doi": "10.1016/j.jds.2024.04.007",
+    "title": "Characteristics and biological responses of selective laser melted Ti6Al4V modified by micro-arc oxidation",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11259684/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11259684.1/PMC11259684.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "2919e34a947bde257cc9239ddff6178beb9dddd947a1f420d2cf8cddebe24247",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 66,
+        "end": 89
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 163,
+        "end": 170
+      },
+      {
+        "topic": "method",
+        "term": "scanning electron microscope",
+        "start": 736,
+        "end": 764
+      },
+      {
+        "topic": "method",
+        "term": "X-ray diffraction",
+        "start": 830,
+        "end": 847
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 1060,
+        "end": 1074
+      },
+      {
+        "topic": "structure",
+        "term": "porous",
+        "start": 1382,
+        "end": 1388
+      }
+    ]
+  },
+  {
+    "id": "PMC10458440",
+    "doi": "10.3390/mi14081642",
+    "title": "Optimising Surface Roughness and Density in Titanium Fabrication via Laser Powder Bed Fusion",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10458440/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10458440.1/PMC10458440.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "62eda86b2aeab853c40fa1dc9ba8b7f221585861bfdef3e908eeda77fffbc8a5",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 91,
+        "end": 100
+      },
+      {
+        "topic": "process",
+        "term": "Laser Powder Bed Fusion",
+        "start": 197,
+        "end": 220
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 420,
+        "end": 428
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 800,
+        "end": 811
+      },
+      {
+        "topic": "process",
+        "term": "scan speed",
+        "start": 819,
+        "end": 829
+      },
+      {
+        "topic": "signal",
+        "term": "175 W",
+        "start": 942,
+        "end": 947
+      },
+      {
+        "topic": "signal",
+        "term": "1914 mm/s",
+        "start": 971,
+        "end": 980
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 1045,
+        "end": 1061
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 1101,
+        "end": 1110
+      }
+    ]
+  },
+  {
+    "id": "PMC9962850",
+    "doi": "10.3390/jfb14020063",
+    "title": "Effect of Heat Treatment on Osteoblast Performance and Bactericidal Behavior of Ti6Al4V(ELI)-3at.%Cu Fabricated by Laser Powder Bed Fusion",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962850/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9962850.1/PMC9962850.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "正文及浮动区未检出 JATS 表格",
+    "difficulty": "中",
+    "abstract_sha256": "07d40bd7ccbb536464797dfcb9ef2ad1acfd3bfefb9403bb3eecd0b5e5abace7",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 121,
+        "end": 128
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 175,
+        "end": 198
+      },
+      {
+        "topic": "process",
+        "term": "heat treatments",
+        "start": 222,
+        "end": 237
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 319,
+        "end": 326
+      },
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 392,
+        "end": 407
+      },
+      {
+        "topic": "process",
+        "term": "stress relieving",
+        "start": 452,
+        "end": 468
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 473,
+        "end": 482
+      },
+      {
+        "topic": "structure",
+        "term": "lamellas",
+        "start": 842,
+        "end": 850
+      }
+    ]
+  },
+  {
+    "id": "PMC7729448",
+    "doi": "10.3390/ma13235584",
+    "title": "Selective Laser Melting and Electron Beam Melting of Ti6Al4V for Orthopedic Applications: A Comparative Study on the Applied Building Direction",
+    "year": 2020,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7729448/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7729448.1/PMC7729448.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "6 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "高",
+    "abstract_sha256": "89f5a984cc61e633ff53dc1da402196a295005b4ea8756fd3b3d6bd944eb7bf2",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 704,
+        "end": 713
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 838,
+        "end": 859
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 1376,
+        "end": 1383
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 1406,
+        "end": 1429
+      }
+    ]
+  },
+  {
+    "id": "PMC5459110",
+    "doi": "10.3390/ma10020145",
+    "title": "Modeling of Processing-Induced Pore Morphology in an Additively-Manufactured Ti-6Al-4V Alloy",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459110/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5459110.1/PMC5459110.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "28cbd87689db581bb59634b8473cd530e6115a1a803760e15a02df411aa12e5b",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 2,
+        "end": 25
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 63,
+        "end": 72
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 123,
+        "end": 130
+      },
+      {
+        "topic": "structure",
+        "term": "pores",
+        "start": 210,
+        "end": 215
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 550,
+        "end": 571
+      },
+      {
+        "topic": "method",
+        "term": "numerical models",
+        "start": 641,
+        "end": 657
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 761,
+        "end": 775
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 886,
+        "end": 891
+      }
+    ]
+  },
+  {
+    "id": "PMC8950065",
+    "doi": "10.3390/mi13030408",
+    "title": "Effect of Porosity on Dynamic Response of Additive Manufacturing Ti-6Al-4V Alloys",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950065/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8950065.1/PMC8950065.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "902f4e2fdfab3125a204cc1f87197105b241b7c55e514b3dc8d128386c076ca4",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 145,
+        "end": 159
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 276,
+        "end": 285
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 351,
+        "end": 374
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 607,
+        "end": 615
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 785,
+        "end": 793
+      },
+      {
+        "topic": "property",
+        "term": "compression",
+        "start": 948,
+        "end": 959
+      }
+    ]
+  },
+  {
+    "id": "PMC9374674",
+    "doi": "10.1038/s41598-022-18096-w",
+    "title": "In situ melt pool measurements for laser powder bed fusion using multi sensing and correlation analysis",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9374674/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9374674.1/PMC9374674.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "ffafd38ccb1d024b72bbbdd48ddd1004f4a230c5a1d184aed23b7a9b5933d52d",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 75,
+        "end": 89
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 119,
+        "end": 126
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 152,
+        "end": 160
+      },
+      {
+        "topic": "structure",
+        "term": "melt pool",
+        "start": 197,
+        "end": 206
+      },
+      {
+        "topic": "material",
+        "term": "Ti–6Al–4V",
+        "start": 620,
+        "end": 629
+      }
+    ]
+  },
+  {
+    "id": "PMC6472056",
+    "doi": "10.3390/ma12060930",
+    "title": "Effect of Process Parameters and High-Temperature Preheating on Residual Stress and Relative Density of Ti6Al4V Processed by Selective Laser Melting",
+    "year": 2019,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6472056/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6472056.1/PMC6472056.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "7 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "969418fc39ebe98741765ebad7b013bc40c4dc3b89c1b7a6dd8ac1543942a03b",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "residual stresses",
+        "start": 72,
+        "end": 89
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 94,
+        "end": 110
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 114,
+        "end": 121
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 142,
+        "end": 165
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 206,
+        "end": 217
+      },
+      {
+        "topic": "process",
+        "term": "preheating",
+        "start": 281,
+        "end": 291
+      }
+    ]
+  },
+  {
+    "id": "PMC10648167",
+    "doi": "10.3390/ma16216992",
+    "title": "Functionality and Mechanical Performance of Miniaturized Non-Assembly Pin-Joints Fabricated in Ti6Al4V by Laser Powder Bed Fusion",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10648167/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC10648167.1/PMC10648167.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "fabb407551b208e637843ddf4788e316a7f2958139a7e1c895bf6317d21ddc84",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "mechanical performance",
+        "start": 81,
+        "end": 103
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 223,
+        "end": 246
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 282,
+        "end": 289
+      },
+      {
+        "topic": "method",
+        "term": "tensile testing",
+        "start": 707,
+        "end": 722
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 707,
+        "end": 714
+      },
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 1376,
+        "end": 1383
+      }
+    ]
+  },
+  {
+    "id": "PMC7915358",
+    "doi": "10.3390/ma14040737",
+    "title": "Fatigue Failure from Inner Surfaces of Additive Manufactured Ti-6Al-4V Components",
+    "year": 2021,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7915358/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC7915358.1/PMC7915358.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "595f5a8e3cdb537a2c279845ec3501faac6a4daaa21241aa60dd789b16d0d242",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "property",
+        "term": "fatigue",
+        "start": 252,
+        "end": 259
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 340,
+        "end": 349
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 602,
+        "end": 611
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 711,
+        "end": 719
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 855,
+        "end": 862
+      }
+    ]
+  },
+  {
+    "id": "PMC9965575",
+    "doi": "10.3390/mi14020354",
+    "title": "Research on Residual Stresses and Microstructures of Selective Laser Melted Ti6Al4V Treated by Thermal Vibration Stress Relief",
+    "year": 2023,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9965575/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9965575.1/PMC9965575.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "表 1 为残余应力，未设强度等性能列",
+    "difficulty": "中",
+    "abstract_sha256": "f3b357cf27b86d6f458df23cc32fe325173de701055d412767924d25f54c8161",
+    "cues": [
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 33,
+        "end": 48
+      },
+      {
+        "topic": "process",
+        "term": "stress relief",
+        "start": 184,
+        "end": 197
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 271,
+        "end": 278
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 299,
+        "end": 322
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 395,
+        "end": 409
+      },
+      {
+        "topic": "signal",
+        "term": "380 °C",
+        "start": 682,
+        "end": 688
+      },
+      {
+        "topic": "signal",
+        "term": "400 MPa",
+        "start": 713,
+        "end": 720
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 956,
+        "end": 961
+      }
+    ]
+  },
+  {
+    "id": "PMC11174121",
+    "doi": "10.3390/ma17112565",
+    "title": "Model-Based Sensitivity Analysis of the Temperature in Laser Powder Bed Fusion",
+    "year": 2024,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11174121/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11174121.1/PMC11174121.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "3 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "7df310b22dcffc4bbf4e0407bf27034ceb96c2f0178a443a22a59d870781c94f",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 114,
+        "end": 137
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 408,
+        "end": 415
+      },
+      {
+        "topic": "property",
+        "term": "temperature field",
+        "start": 632,
+        "end": 649
+      },
+      {
+        "topic": "structure",
+        "term": "molten pool",
+        "start": 654,
+        "end": 665
+      },
+      {
+        "topic": "process",
+        "term": "energy density",
+        "start": 977,
+        "end": 991
+      },
+      {
+        "topic": "process",
+        "term": "laser power",
+        "start": 1391,
+        "end": 1402
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 1492,
+        "end": 1506
+      }
+    ]
+  },
+  {
+    "id": "PMC11754831",
+    "doi": "10.1038/s41467-025-56267-1",
+    "title": "Active learning framework to optimize process parameters for additive-manufactured Ti-6Al-4V with high strength and ductility",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11754831/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC11754831.1/PMC11754831.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 1 表头或行名含 Ultimate Tensile Strength",
+    "difficulty": "低",
+    "abstract_sha256": "a6c3dc2c427b707fcaf46d278ba73971b48bdf14ee5dc68032bece635ece7ec4",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "heat-treatment",
+        "start": 23,
+        "end": 37
+      },
+      {
+        "topic": "process",
+        "term": "laser powder bed fusion",
+        "start": 52,
+        "end": 75
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 90,
+        "end": 99
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 117,
+        "end": 125
+      },
+      {
+        "topic": "property",
+        "term": "ductility",
+        "start": 130,
+        "end": 139
+      },
+      {
+        "topic": "property",
+        "term": "tensile strength",
+        "start": 942,
+        "end": 958
+      },
+      {
+        "topic": "property",
+        "term": "tensile",
+        "start": 942,
+        "end": 949
+      },
+      {
+        "topic": "property",
+        "term": "elongation",
+        "start": 969,
+        "end": 979
+      },
+      {
+        "topic": "signal",
+        "term": "1190 MPa",
+        "start": 983,
+        "end": 991
+      }
+    ]
+  },
+  {
+    "id": "PMC13567676",
+    "doi": "10.3390/ma19173784",
+    "title": "Investigation of the Corrosion and Wear Behavior of Electrochemically Deposited Zn-Co-Graphene-TiO2 Nanocomposite Coatings on Ti6Al4V Substrates Fabricated by Selective Laser Melting (SLM)",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13567676/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13567676.1/PMC13567676.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "7 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "c42d6e3f0a1cb24d241f32506882d85323ffd1cf181eef4ea5b1a187af7bd98d",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructural",
+        "start": 28,
+        "end": 43
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 63,
+        "end": 72
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser-Melted",
+        "start": 184,
+        "end": 206
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 213,
+        "end": 220
+      },
+      {
+        "topic": "method",
+        "term": "XRD",
+        "start": 262,
+        "end": 265
+      },
+      {
+        "topic": "method",
+        "term": "SEM",
+        "start": 267,
+        "end": 270
+      },
+      {
+        "topic": "structure",
+        "term": "grain",
+        "start": 374,
+        "end": 379
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 416,
+        "end": 422
+      },
+      {
+        "topic": "property",
+        "term": "wear",
+        "start": 462,
+        "end": 466
+      },
+      {
+        "topic": "signal",
+        "term": "37 °C",
+        "start": 671,
+        "end": 676
+      }
+    ]
+  },
+  {
+    "id": "PMC9694410",
+    "doi": "10.1016/j.heliyon.2022.e11725",
+    "title": "Influence of the thermal-fluid behavior on the microstructure evolution during the process of selective laser melting of Ti6Al4V",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694410/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9694410.1/PMC9694410.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "c032259895224a251ab85287929803844e30fdafb8dec4c9e672fce3a69f0c26",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 19,
+        "end": 33
+      },
+      {
+        "topic": "process",
+        "term": "scanning speed",
+        "start": 73,
+        "end": 87
+      },
+      {
+        "topic": "structure",
+        "term": "meltpool",
+        "start": 128,
+        "end": 136
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 148,
+        "end": 171
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 189,
+        "end": 196
+      },
+      {
+        "topic": "structure",
+        "term": "interface",
+        "start": 579,
+        "end": 588
+      }
+    ]
+  },
+  {
+    "id": "PMC5706191",
+    "doi": "10.3390/ma10111244",
+    "title": "Mesoporous Bioactive Glass Functionalized 3D Ti-6Al-4V Scaffolds with Improved Surface Bioactivity",
+    "year": 2017,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5706191/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC5706191.1/PMC5706191.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "1 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "f857c528e97b2ede725d433d8075bea19c5f46a102c0a1e737d4339f29212a45",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "Porous",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 7,
+        "end": 16
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 50,
+        "end": 73
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 137,
+        "end": 158
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 730,
+        "end": 744
+      },
+      {
+        "topic": "structure",
+        "term": "interfacial",
+        "start": 883,
+        "end": 894
+      },
+      {
+        "topic": "property",
+        "term": "compressive",
+        "start": 936,
+        "end": 947
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 948,
+        "end": 956
+      }
+    ]
+  },
+  {
+    "id": "PMC8953129",
+    "doi": "10.3390/ma15062047",
+    "title": "Additive Manufacturing of AlSi10Mg and Ti6Al4V Lightweight Alloys via Laser Powder Bed Fusion: A Review of Heat Treatments Effects",
+    "year": 2022,
+    "type": "综述",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953129/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC8953129.1/PMC8953129.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 10 表头或行名含 E (GPa)",
+    "difficulty": "高",
+    "abstract_sha256": "7f65365861aa4a427b3bfd8cc4044469090280e7fe477c7060a36d931a99cab6",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "Laser powder bed fusion",
+        "start": 0,
+        "end": 23
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 238,
+        "end": 245
+      },
+      {
+        "topic": "structure",
+        "term": "microstructures",
+        "start": 270,
+        "end": 285
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 290,
+        "end": 311
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 353,
+        "end": 367
+      },
+      {
+        "topic": "process",
+        "term": "stress relief",
+        "start": 923,
+        "end": 936
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 938,
+        "end": 947
+      },
+      {
+        "topic": "process",
+        "term": "hot isostatic pressing",
+        "start": 988,
+        "end": 1010
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 1131,
+        "end": 1140
+      },
+      {
+        "topic": "property",
+        "term": "fracture",
+        "start": 1167,
+        "end": 1175
+      }
+    ]
+  },
+  {
+    "id": "PMC12843397",
+    "doi": "10.3390/ma19020401",
+    "title": "Effect of Post-Printing Methods on the Microstructure and Mechanical Properties of Ti6Al4V Titanium Alloy Samples Fabricated Using Laser Powder Bed Fusion",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12843397/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12843397.1/PMC12843397.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 4 表头或行名含 Yield strength",
+    "difficulty": "低",
+    "abstract_sha256": "d2c060be6b9e5e757d0c44d709a86bf6b59eeb6efa756ad47ddc55d1da7eab66",
+    "cues": [
+      {
+        "topic": "process",
+        "term": "LPBF",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 221,
+        "end": 229
+      },
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 246,
+        "end": 260
+      },
+      {
+        "topic": "property",
+        "term": "residual stresses",
+        "start": 389,
+        "end": 406
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 524,
+        "end": 537
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 560,
+        "end": 567
+      },
+      {
+        "topic": "process",
+        "term": "Hot isostatic pressing",
+        "start": 652,
+        "end": 674
+      },
+      {
+        "topic": "signal",
+        "term": "910 °C",
+        "start": 706,
+        "end": 712
+      },
+      {
+        "topic": "process",
+        "term": "annealing",
+        "start": 733,
+        "end": 742
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 982,
+        "end": 996
+      },
+      {
+        "topic": "property",
+        "term": "strengthening",
+        "start": 1253,
+        "end": 1266
+      },
+      {
+        "topic": "structure",
+        "term": "defect",
+        "start": 1612,
+        "end": 1618
+      }
+    ]
+  },
+  {
+    "id": "PMC13515653",
+    "doi": "10.3390/mi17080890",
+    "title": "Effects of Sandblasting at Different Angles Combined with Subsequent Acid Pickling on the Microstructure and Surface Properties of SLM-Formed Ti-6Al-4V Alloy",
+    "year": 2026,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13515653/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC13515653.1/PMC13515653.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "e9fbbed6be0d9d8a0e653c1228043d8baeaea9f331d12ab4d3a944fc826b7186",
+    "cues": [
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 45,
+        "end": 53
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 55,
+        "end": 64
+      },
+      {
+        "topic": "process",
+        "term": "Selective laser melting",
+        "start": 186,
+        "end": 209
+      },
+      {
+        "topic": "structure",
+        "term": "defects",
+        "start": 357,
+        "end": 364
+      },
+      {
+        "topic": "property",
+        "term": "roughness",
+        "start": 386,
+        "end": 395
+      },
+      {
+        "topic": "property",
+        "term": "microhardness",
+        "start": 992,
+        "end": 1005
+      },
+      {
+        "topic": "property",
+        "term": "residual stress",
+        "start": 1047,
+        "end": 1062
+      },
+      {
+        "topic": "method",
+        "term": "Scanning electron microscopy",
+        "start": 1258,
+        "end": 1286
+      },
+      {
+        "topic": "property",
+        "term": "wettability",
+        "start": 1863,
+        "end": 1874
+      }
+    ]
+  },
+  {
+    "id": "PMC9781265",
+    "doi": "10.3390/ma15249072",
+    "title": "Optimisation of Selective Laser Melted Ti6Al4V Functionally Graded Lattice Structures Accounting for Structural Safety",
+    "year": 2022,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9781265/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC9781265.1/PMC9781265.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "2 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "2ecdea038fe5099817a65c86d32b5c5373f862c4409e097b665454dac99c65c7",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 88,
+        "end": 95
+      },
+      {
+        "topic": "property",
+        "term": "yield stress",
+        "start": 365,
+        "end": 377
+      },
+      {
+        "topic": "method",
+        "term": "compression tests",
+        "start": 521,
+        "end": 538
+      },
+      {
+        "topic": "property",
+        "term": "compression",
+        "start": 521,
+        "end": 532
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melted",
+        "start": 542,
+        "end": 564
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 583,
+        "end": 590
+      },
+      {
+        "topic": "property",
+        "term": "relative density",
+        "start": 802,
+        "end": 818
+      },
+      {
+        "topic": "property",
+        "term": "strength",
+        "start": 1173,
+        "end": 1181
+      }
+    ]
+  },
+  {
+    "id": "PMC6213716",
+    "doi": "10.3390/ma11101856",
+    "title": "Configuration Optimization Design of Ti6Al4V Lattice Structure Formed by SLM",
+    "year": 2018,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213716/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC6213716.1/PMC6213716.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "否",
+    "table_basis": "4 张表的题注、表头和行名未检出力学性能",
+    "difficulty": "中",
+    "abstract_sha256": "0fb1c3658096642a6b42e11d175b8c5002430b93e495e73cd9629b9644db85cc",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "lattice",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 103,
+        "end": 124
+      },
+      {
+        "topic": "material",
+        "term": "Ti6Al4V",
+        "start": 746,
+        "end": 753
+      },
+      {
+        "topic": "process",
+        "term": "selective laser melting",
+        "start": 761,
+        "end": 784
+      },
+      {
+        "topic": "property",
+        "term": "compression",
+        "start": 821,
+        "end": 832
+      },
+      {
+        "topic": "method",
+        "term": "finite element",
+        "start": 861,
+        "end": 875
+      },
+      {
+        "topic": "property",
+        "term": "modulus",
+        "start": 1099,
+        "end": 1106
+      }
+    ]
+  },
+  {
+    "id": "PMC12019387",
+    "doi": "10.1038/s41598-025-98349-6",
+    "title": "Effect of processing on microstructure, mechanical properties, corrosion and biocompatibility of additive manufacturing Ti-6Al-4V orthopaedic implants",
+    "year": 2025,
+    "type": "研究论文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12019387/",
+    "xml": "https://pmc-oa-opendata.s3.us-east-1.amazonaws.com/PMC12019387.1/PMC12019387.1.xml",
+    "material": "Ti-6Al-4V",
+    "composition": null,
+    "table": "是",
+    "table_basis": "Table 3 表头或行名含 Microhardness",
+    "difficulty": "高",
+    "abstract_sha256": "9419b6dfc2399a3f9b07fb22c214ff64333a74e353e85264182c502a9ce0bdf6",
+    "cues": [
+      {
+        "topic": "structure",
+        "term": "microstructure",
+        "start": 25,
+        "end": 39
+      },
+      {
+        "topic": "structure",
+        "term": "porosity",
+        "start": 41,
+        "end": 49
+      },
+      {
+        "topic": "property",
+        "term": "mechanical properties",
+        "start": 51,
+        "end": 72
+      },
+      {
+        "topic": "property",
+        "term": "corrosion",
+        "start": 77,
+        "end": 86
+      },
+      {
+        "topic": "material",
+        "term": "Ti-6Al-4V",
+        "start": 101,
+        "end": 110
+      },
+      {
+        "topic": "process",
+        "term": "hip",
+        "start": 111,
+        "end": 114
+      },
+      {
+        "topic": "process",
+        "term": "Selective Laser Melting",
+        "start": 147,
+        "end": 170
+      },
+      {
+        "topic": "process",
+        "term": "heat treatment",
+        "start": 249,
+        "end": 263
+      },
+      {
+        "topic": "structure",
+        "term": "lamellar",
+        "start": 403,
+        "end": 411
+      },
+      {
+        "topic": "structure",
+        "term": "α + β",
+        "start": 412,
+        "end": 417
+      },
+      {
+        "topic": "structure",
+        "term": "α’",
+        "start": 512,
+        "end": 514
+      },
+      {
+        "topic": "property",
+        "term": "Microhardness",
+        "start": 625,
+        "end": 638
+      },
+      {
+        "topic": "signal",
+        "term": "400 HV",
+        "start": 677,
+        "end": 683
+      }
+    ]
+  }
+]

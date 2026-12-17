@@ -1,0 +1,696 @@
+[
+  {
+    "q": "多步热处理后，哪些三态组织试样的 UTS ≥ 1080 MPa 且延伸率 ≥ 15%？",
+    "answer": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 UTS、EL",
+      "且满足 UTS >= 1080，EL >= 15",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC10648098/HLT-H/EL",
+        "sid": "PMC10648098/HLT-H",
+        "metric": "EL",
+        "value": 18.5,
+        "unit": "%",
+        "raw": "18.5 ± 4.1",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.3、图 5a–b（HLT 组）",
+            "quote": "trimodal microstructure"
+          },
+          {
+            "location": "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H",
+            "quote": "El (%) → 18.5 ± 4.1"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "HLT-H",
+        "process": "SLM（90 W，450 mm/s），多步热处理（950、850、750、650 °C 依次保温，每步 2 h，逐级炉冷至室温）",
+        "structure": "三态组织（片层、短棒、等轴 α），α 晶粒间有 β 层",
+        "condition": "水平（垂直于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC10648098/HLT-H/UTS",
+        "sid": "PMC10648098/HLT-H",
+        "metric": "UTS",
+        "value": 1089.0,
+        "unit": "MPa",
+        "raw": "1089 ± 8",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.3、图 5a–b（HLT 组）",
+            "quote": "trimodal microstructure"
+          },
+          {
+            "location": "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H",
+            "quote": "UTS (MPa) → 1089 ± 8"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "HLT-H",
+        "process": "SLM（90 W，450 mm/s），多步热处理（950、850、750、650 °C 依次保温，每步 2 h，逐级炉冷至室温）",
+        "structure": "三态组织（片层、短棒、等轴 α），α 晶粒间有 β 层",
+        "condition": "水平（垂直于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC10648098/HLT-V/EL",
+        "sid": "PMC10648098/HLT-V",
+        "metric": "EL",
+        "value": 15.8,
+        "unit": "%",
+        "raw": "15.8 ± 2.8",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.3、图 5a–b（HLT 组）",
+            "quote": "trimodal microstructure"
+          },
+          {
+            "location": "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V",
+            "quote": "El (%) → 15.8 ± 2.8"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "HLT-V",
+        "process": "SLM（90 W，450 mm/s），多步热处理（950、850、750、650 °C 依次保温，每步 2 h，逐级炉冷至室温）",
+        "structure": "三态组织（片层、短棒、等轴 α），α 晶粒间有 β 层",
+        "condition": "竖直（平行于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC10648098/HLT-V/UTS",
+        "sid": "PMC10648098/HLT-V",
+        "metric": "UTS",
+        "value": 1092.0,
+        "unit": "MPa",
+        "raw": "1092 ± 2",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.3、图 5a–b（HLT 组）",
+            "quote": "trimodal microstructure"
+          },
+          {
+            "location": "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V",
+            "quote": "UTS (MPa) → 1092 ± 2"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "HLT-V",
+        "process": "SLM（90 W，450 mm/s），多步热处理（950、850、750、650 °C 依次保温，每步 2 h，逐级炉冷至室温）",
+        "structure": "三态组织（片层、短棒、等轴 α），α 晶粒间有 β 层",
+        "condition": "竖直（平行于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC10648098"
+    ]
+  },
+  {
+    "q": "PMC8911846 中 850 °C 炉冷和水淬的抗拉强度分别是多少？",
+    "answer": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 UTS",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC8911846/HT850FC/UTS",
+        "sid": "PMC8911846/HT850FC",
+        "metric": "UTS",
+        "value": 986.0,
+        "unit": "MPa",
+        "raw": "986",
+        "evidence": [
+          {
+            "location": "materials-15-01978-t001 · 含表头第 2 行 · Al、V 列 · 粉末化学分析，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.11% · V 4.02%"
+          },
+          {
+            "location": "表 1 粉末（Al 6.11、V 4.02，质量分数 %），§2.1–2.3 制备与拉伸，表 3 第 2 行工艺",
+            "quote": "Ti6Al4V powder"
+          },
+          {
+            "location": "§3.1.2、图 12–14、结论第 2 条",
+            "quote": "mixed lamellar structure"
+          },
+          {
+            "location": "表 3 第 2 行（HT850FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC",
+            "quote": "UTS/MPa → 986"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC8911846",
+        "sample": "HT850FC",
+        "process": "SLM（125 W，1000 mm/s），850 °C 保温 2 h，炉冷",
+        "structure": "片层 α + β，XRD 另检出少量 α″",
+        "condition": "室温拉伸，1 mm/min，每组 3 件，取向与试验标准未核实",
+        "composition": {
+          "Al": "6.11",
+          "V": "4.02",
+          "basis": "粉末化学分析，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-15-01978-t001 · 含表头第 2 行 · Al、V 列"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC8911846/HT850WC/UTS",
+        "sid": "PMC8911846/HT850WC",
+        "metric": "UTS",
+        "value": 930.0,
+        "unit": "MPa",
+        "raw": "930",
+        "evidence": [
+          {
+            "location": "materials-15-01978-t001 · 含表头第 2 行 · Al、V 列 · 粉末化学分析，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.11% · V 4.02%"
+          },
+          {
+            "location": "表 1 粉末（Al 6.11、V 4.02，质量分数 %），§2.1–2.3 制备与拉伸，表 3 第 3 行工艺",
+            "quote": "Ti6Al4V powder"
+          },
+          {
+            "location": "§3.1.2、图 15–18 对应正文",
+            "quote": "orthorhombic α″"
+          },
+          {
+            "location": "表 3 第 3 行（HT850WC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[3] · 列 8,9,10 · HT850WC",
+            "quote": "UTS/MPa → 930"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC8911846",
+        "sample": "HT850WC",
+        "process": "SLM（125 W，1000 mm/s），850 °C 保温 2 h，水淬",
+        "structure": "α、α″ 马氏体及少量 β",
+        "condition": "室温拉伸，1 mm/min，每组 3 件，取向与试验标准未核实",
+        "composition": {
+          "Al": "6.11",
+          "V": "4.02",
+          "basis": "粉末化学分析，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-15-01978-t001 · 含表头第 2 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC8911846"
+    ]
+  },
+  {
+    "q": "含马氏体的原始态试样中，哪一个屈服强度最高？",
+    "answer": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 YS",
+      "在匹配组内按中心值取极值",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC10648098/AF-V/YS",
+        "sid": "PMC10648098/AF-V",
+        "metric": "YS",
+        "value": 1400.0,
+        "unit": "MPa",
+        "raw": "1400 ± 8",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.1、图 2a–c（AF 组）",
+            "quote": "Acicular α′ martensite"
+          },
+          {
+            "location": "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V",
+            "quote": "YS (MPa) → 1400 ± 8"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "AF-V",
+        "process": "SLM（90 W，450 mm/s），原始态",
+        "structure": "先前 β 柱状晶内以针状 α′ 马氏体为主",
+        "condition": "竖直（平行于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC10648098"
+    ]
+  },
+  {
+    "q": "PMC8509325 的抗压强度如何变化？",
+    "answer": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 UCS",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC8509325/1000 °C/UCS",
+        "sid": "PMC8509325/1000 °C",
+        "metric": "UCS",
+        "value": 1182.0,
+        "unit": "MPa",
+        "raw": "1182",
+        "evidence": [
+          {
+            "location": "正文 p5 · 仅确认牌号，未采集元素比例",
+            "quote": "Ti-6Al-4V ELI"
+          },
+          {
+            "location": "§2.1–2.2 粉末与打印参数，§2.5 压缩试验。牌号按 §2.1 和图 4，§2.3 首句误写疑点待核",
+            "quote": "Ti-6Al-4V ELI"
+          },
+          {
+            "location": "§2.3 热处理第 2 句",
+            "quote": "1000 °C for 2 h"
+          },
+          {
+            "location": "§3.3 图 4f，§3.4 末段",
+            "quote": "2.2 μm vs. 5.7 μm"
+          },
+          {
+            "location": "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 10 句 · 1000 °C",
+            "quote": "compressive strength (MPa) → 1182"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC8509325",
+        "sample": "1000 °C",
+        "process": "SLM（125 W，480 mm/s），氮气中 1000 °C 保温 2 h，平均 0.04 °C/s 冷却",
+        "structure": "α′ 分解，片层 α + β，片层宽度约 5.7 µm",
+        "condition": "垂直成形方向压缩，10⁻³ s⁻¹，5 件均值，温度和标准未核实",
+        "composition": {
+          "Al": null,
+          "V": null,
+          "basis": "仅确认牌号，未采集元素比例",
+          "grade": "Ti-6Al-4V ELI",
+          "location": "正文 p5"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC8509325/As-built/UCS",
+        "sid": "PMC8509325/As-built",
+        "metric": "UCS",
+        "value": 1512.0,
+        "unit": "MPa",
+        "raw": "1512",
+        "evidence": [
+          {
+            "location": "正文 p5 · 仅确认牌号，未采集元素比例",
+            "quote": "Ti-6Al-4V ELI"
+          },
+          {
+            "location": "§2.1–2.2 原料与打印参数，§2.5 压缩试验",
+            "quote": "Ti-6Al-4V ELI"
+          },
+          {
+            "location": "§3.3 图 3a、4a，§3.5 正文 p28 首句",
+            "quote": "fully acicular α′-martensite phase"
+          },
+          {
+            "location": "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 1 句 · As-built",
+            "quote": "compressive strength (MPa) → 1512"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC8509325",
+        "sample": "As-built",
+        "process": "SLM（125 W，480 mm/s），原始态",
+        "structure": "针状 α′ 马氏体，沿成形方向可见柱状晶",
+        "condition": "垂直成形方向压缩，10⁻³ s⁻¹，5 件均值，温度和标准未核实",
+        "composition": {
+          "Al": null,
+          "V": null,
+          "basis": "仅确认牌号，未采集元素比例",
+          "grade": "Ti-6Al-4V ELI",
+          "location": "正文 p5"
+        }
+      }
+    ],
+    "papers": [
+      "PMC8509325"
+    ]
+  },
+  {
+    "q": "粉末 Al ≥ 6.5% 且含三态组织的水平试样，室温抗拉强度是多少？",
+    "answer": "PMC10648098/HLT-H · UTS 1089 ± 8 MPa。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 UTS",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC10648098/HLT-H/UTS",
+        "sid": "PMC10648098/HLT-H",
+        "metric": "UTS",
+        "value": 1089.0,
+        "unit": "MPa",
+        "raw": "1089 ± 8",
+        "evidence": [
+          {
+            "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列 · 粉末实测，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.52% · V 4.27%"
+          },
+          {
+            "location": "表 1 粉末实测（Al 6.52、V 4.27，质量分数 %），§2.2 制备，§2.4 拉伸方向与条件",
+            "quote": "Ti-6Al-4V powder"
+          },
+          {
+            "location": "§3.3、图 5a–b（HLT 组）",
+            "quote": "trimodal microstructure"
+          },
+          {
+            "location": "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H",
+            "quote": "UTS (MPa) → 1089 ± 8"
+          }
+        ],
+        "confidence": 0.97,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC10648098",
+        "sample": "HLT-H",
+        "process": "SLM（90 W，450 mm/s），多步热处理（950、850、750、650 °C 依次保温，每步 2 h，逐级炉冷至室温）",
+        "structure": "三态组织（片层、短棒、等轴 α），α 晶粒间有 β 层",
+        "condition": "水平（垂直于构建方向），室温拉伸，GB/T 228.1-2021，10⁻³ s⁻¹，两次平均",
+        "composition": {
+          "Al": "6.52",
+          "V": "4.27",
+          "basis": "粉末实测，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-16-06947-t001 · 含表头第 3 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC10648098"
+    ]
+  },
+  {
+    "q": "PMC6356939 去应力后的硬度是多少？",
+    "answer": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 Hardness",
+      "回读表格或正文依据"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC6356939/Stress relieving/Hardness",
+        "sid": "PMC6356939/Stress relieving",
+        "metric": "Hardness",
+        "value": 390.0,
+        "unit": "HV",
+        "raw": "390 ± 18",
+        "evidence": [
+          {
+            "location": "materials-12-00321-t002 · 含表头第 2 行 · Al、V 列 · 粉末报告值，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.25% · V 3.90%"
+          },
+          {
+            "location": "表 1–2 粉末（Al 6.25、V 3.90，质量分数 %）与打印，§2 热处理及试验，§3.2.1 取向",
+            "quote": "1003 K for 2 h"
+          },
+          {
+            "location": "图 5b，表 3 Stress relieving 行，依次为 α′、α、β",
+            "quote": "9.90 | 79.55 | 10.55"
+          },
+          {
+            "location": "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集 · materials-12-00321-t004 · tbody/tr[2] · 列 3,4,7 · Stress relieving",
+            "quote": "Hardness (HV) → 390 ± 18"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC6356939",
+        "sample": "Stress relieving",
+        "process": "SLM（135 W，800 mm/s，层厚 30 µm），氮气中 1003 K 去应力 2 h，炉冷",
+        "structure": "部分 α′ 分解，α′ 9.90%，α 79.55%，β 10.55%",
+        "condition": "室温拉伸，edge 取向，2 mm/min，标距 12 mm，标准未核实。维氏硬度 500 gf，5 s",
+        "composition": {
+          "Al": "6.25",
+          "V": "3.90",
+          "basis": "粉末报告值，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-12-00321-t002 · 含表头第 2 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC6356939"
+    ]
+  },
+  {
+    "q": "哪些原始态抗拉强度存在跨文献差异？",
+    "answer": "PMC11433528/S8 · UTS 805 ± 38 MPa；PMC12787245/S0-as-build · UTS 914 ± 5 MPa。条件待核对，相同标称工艺下 S8 与 S0-as-build 的 UTS 相差 13.5%（以较小值为基准），保留双方",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 UTS",
+      "展开差异关系两端"
+    ],
+    "facts": [
+      {
+        "version": 1,
+        "id": "PMC11433528/S8/UTS",
+        "sid": "PMC11433528/S8",
+        "metric": "UTS",
+        "value": 805.0,
+        "unit": "MPa",
+        "raw": "805 ± 38",
+        "evidence": [
+          {
+            "location": "materials-17-04604-t001 · 含表头第 2 行 · Al、V 列 · 粉末报告值，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.00% · V 4.00%"
+          },
+          {
+            "location": "表 1 粉末（Al 6.00、V 4.00，质量分数 %），表 2 S8，§2.8 试验",
+            "quote": "Ti-6Al-4V"
+          },
+          {
+            "location": "表 3 Ti-6Al-4V S8，§3.1 图 7，§3.4 图 14、15A",
+            "quote": "metastable α’-phase martensite"
+          },
+          {
+            "location": "表 6 Ti-6Al-4V 分组 S8，Rp0.2、Rm、A25mm 三列 · materials-17-04604-t006 · tbody/tr[10] · 列 3,4,5 · S8",
+            "quote": "Rm [MPa] → 805 ± 38"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC11433528",
+        "sample": "S8",
+        "process": "SLM（250 W，1200 mm/s，扫描间距 0.1 mm，层厚 0.03 mm），原始态",
+        "structure": "原 β 柱状晶内针状 α′ 马氏体，相对密度 98.42%",
+        "condition": "室温拉伸，PN-EN ISO 6892-1:2020-05，5 件均值，标距 25 mm，取向未核实",
+        "composition": {
+          "Al": "6.00",
+          "V": "4.00",
+          "basis": "粉末报告值，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-17-04604-t001 · 含表头第 2 行 · Al、V 列"
+        }
+      },
+      {
+        "version": 1,
+        "id": "PMC12787245/S0-as-build/UTS",
+        "sid": "PMC12787245/S0-as-build",
+        "metric": "UTS",
+        "value": 914.0,
+        "unit": "MPa",
+        "raw": "914 ± 5",
+        "evidence": [
+          {
+            "location": "materials-19-00080-t001 · 含表头第 2 行 · Al、V 列 · 粉末供应商证书，质量百分比",
+            "quote": "Ti-6Al-4V · Al 6.00% · V 4.00%"
+          },
+          {
+            "location": "表 1 粉末（Al 6.00、V 4.00，质量分数 %），表 2 工艺，§2.4.5 拉伸",
+            "quote": "parallel to the build direction"
+          },
+          {
+            "location": "§3.4 图 2 的 S0 组，§3.5 表 9 后首段",
+            "quote": "acicular α′ martensitic microstructure"
+          },
+          {
+            "location": "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列 · materials-19-00080-t009 · tbody/tr[2] · 列 3,5 · S0-as-build",
+            "quote": "Rm [MPa] → 914 ± 5"
+          }
+        ],
+        "confidence": 0.9,
+        "agent": "ExtractAgent@rules-1.1",
+        "status": "verified",
+        "paper": "PMC12787245",
+        "sample": "S0-as-build",
+        "process": "SLM（250 W，1200 mm/s，扫描间距 0.1 mm，层厚 0.03 mm），原始态",
+        "structure": "原 β 柱状晶内细针状 α′ 马氏体",
+        "condition": "室温拉伸，平行成形方向，ISO 6892-1:2020-05，§2.3 与 §2.4.5 试样数不一致，标距未核实",
+        "composition": {
+          "Al": "6.00",
+          "V": "4.00",
+          "basis": "粉末供应商证书，质量百分比",
+          "grade": "Ti-6Al-4V",
+          "location": "materials-19-00080-t001 · 含表头第 2 行 · Al、V 列"
+        }
+      }
+    ],
+    "papers": [
+      "PMC11433528",
+      "PMC12787245"
+    ]
+  },
+  {
+    "q": "哪些文献摘要同时提到疲劳和热处理？",
+    "answer": "摘要命中 5 篇，仅表示概念共现。",
+    "steps": [
+      "摘要概念索引",
+      "交集筛选 热处理、疲劳"
+    ],
+    "papers": [
+      "PMC5951421",
+      "PMC12347111",
+      "PMC7999427",
+      "PMC8585259",
+      "PMC9962850"
+    ],
+    "facts": []
+  },
+  {
+    "q": "PMC8875346 950 °C 退火的屈服强度是多少？",
+    "answer": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+    "steps": [
+      "快照 v1 · Ti-6Al-4V",
+      "关联文献、试样及工艺",
+      "匹配组织与测试条件",
+      "同一试样关联 YS",
+      "回读表格或正文依据"
+    ],
+    "facts": [],
+    "papers": []
+  }
+]

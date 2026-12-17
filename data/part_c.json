@@ -1,0 +1,46 @@
+[
+  {
+    "pmc": "PMC5951421", "sample": "SLM",
+    "process": "SLM，真空炉 4 h 升至 1093 K，保温 90 min，缓冷",
+    "structure": "柱状先前 β 晶粒，薄片层 α 与少量片间 β",
+    "condition": "室温拉伸，CSN EN ISO 6892-1，0.001 s⁻¹，3 件，取向未核实",
+    "evidence": [
+      {"location":"题名，方法正文 p12、p14，SLM 组","quote":"heated up to 1093 K in 4 h"},
+      {"location":"图 3a、c 与正文 p17","quote":"thin α-lamellae"}
+    ],
+    "row":{"location":"表 2 第 1 行 SLM","headers":["YS (MPa)","UTS (MPa)","EL (%)"],"cells":["1010 ± 18","1045 ± 12","8.0 ± 0.3"]}
+  },
+  {
+    "pmc": "PMC12347111", "sample": "AT",
+    "process": "SLM（350 W，1200 mm/s），800 °C 退火 2 h，炉冷",
+    "structure": "均匀针状 α",
+    "condition": "室温拉伸，ASTM E8/E8M，每方向 3 件，正文为横竖向概述，强度为约值",
+    "evidence": [
+      {"location":"题名与方法正文 p4、p7，AT 组","quote":"800 °C for 2 h"},
+      {"location":"图 5 及正文 p13","quote":"acicular α"}
+    ],
+    "row":{"location":"图 5b、c 对应正文 p13（AT，强度约值）","headers":["UTS (MPa)","YS (MPa)","EL (%)"],"cells":["≈1030","≈955","16.2"]}
+  },
+  {
+    "pmc": "PMC12347111", "sample": "HIP",
+    "process": "SLM（350 W，1200 mm/s），920 °C 热等静压 HIP 150 MPa 3 h，炉冷",
+    "structure": "粗化板条 α，宽 3–5 μm",
+    "condition": "室温拉伸，ASTM E8/E8M，每方向 3 件，正文为横竖向概述，强度为约值",
+    "evidence": [
+      {"location":"题名与方法正文 p4、p7，HIP 组","quote":"920 °C and 150 MPa"},
+      {"location":"图 3 与正文 p10、p14","quote":"coarsening of the lath α"}
+    ],
+    "row":{"location":"图 5 对应正文 p14（HIP，强度约值）","headers":["UTS (MPa)","YS (MPa)","EL (%)"],"cells":["≈935","≈850","16.3"]}
+  },
+  {
+    "pmc":"PMC13363186","sample":"As-built",
+    "process":"PBF-LB，原始态",
+    "structure":"细针状 α′ 马氏体",
+    "condition":"拉伸 ASTM E8M，标距 25 mm，0.5 mm/min，5 件，温度和取向未核实。硬度为 xz 面 HV0.5/15",
+    "evidence":[
+      {"location":"表 1、正文 p16、p24、p43","quote":"Gas-atomized Ti6Al4V powder"},
+      {"location":"图 10–11 附近正文 p44","quote":"fine acicular α′ martensitic microstructure"}
+    ],
+    "row":{"location":"正文 p44，图 10–11 讨论，原始态","headers":["Hardness (HV)","UTS (MPa)","EL (%)"],"cells":["358 ± 4","≈1134","≈4.5"]}
+  }
+]

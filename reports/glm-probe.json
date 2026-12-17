@@ -1,0 +1,66 @@
+{
+  "started": "2026-12-17T15:29:48.498+00:00",
+  "model": "glm-4.7-flash",
+  "retries": 0,
+  "status": "verified",
+  "request": {
+    "model": "glm-4.7-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "从以下材料论文表格行抽取所有性能。只返回 JSON 对象，键 claims 为按原顺序的数组。每项必须含 metric (YS、UTS 或 EL，T.E 表示延伸率 EL)、unit (MPa 或 %)、value (数值)、raw (原单元格字符串，不加单位)、pos (从0起的整数列序)。"
+      },
+      {
+        "role": "user",
+        "content": "{\"cells\":[\"932\",\"986\",\"13\"],\"headers\":[\"YS/MPa\",\"UTS/MPa\",\"T.E%\"],\"sample\":\"PMC8911846/HT850FC\"}"
+      }
+    ],
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "max_tokens": 400,
+    "temperature": 0.1
+  },
+  "http": 200,
+  "returned_model": "glm-4.7-flash",
+  "usage": {
+    "completion_tokens": 135,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 169,
+    "prompt_tokens_details": {
+      "cached_tokens": 2
+    },
+    "total_tokens": 304
+  },
+  "claims": [
+    {
+      "metric": "YS",
+      "unit": "MPa",
+      "value": 932,
+      "raw": "932",
+      "pos": 0
+    },
+    {
+      "metric": "UTS",
+      "unit": "MPa",
+      "value": 986,
+      "raw": "986",
+      "pos": 1
+    },
+    {
+      "metric": "EL",
+      "unit": "%",
+      "value": 13,
+      "raw": "13",
+      "pos": 2
+    }
+  ],
+  "question": "PMC8911846 HT850FC 的抗拉强度、屈服强度和延伸率是多少？",
+  "answer": "PMC8911846/HT850FC · EL 13 %，UTS 986 MPa，YS 932 MPa。",
+  "elapsed_ms": 2429
+}

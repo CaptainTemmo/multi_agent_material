@@ -1,0 +1,204 @@
+[
+  {
+    "pmc": "PMC8509325",
+    "sample": "As-built",
+    "process": "SLM（125 W，480 mm/s），原始态",
+    "structure": "针状 α′ 马氏体，沿成形方向可见柱状晶",
+    "condition": "垂直成形方向压缩，10⁻³ s⁻¹，5 件均值，温度和标准未核实",
+    "evidence": [
+      {
+        "location": "§2.1–2.2 原料与打印参数，§2.5 压缩试验",
+        "quote": "Ti-6Al-4V ELI"
+      },
+      {
+        "location": "§3.3 图 3a、4a，§3.5 正文 p28 首句",
+        "quote": "fully acicular α′-martensite phase"
+      }
+    ],
+    "row": {
+      "location": "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度",
+      "headers": ["UCS (MPa)"],
+      "cells": ["1512"]
+    }
+  },
+  {
+    "pmc": "PMC8509325",
+    "sample": "1000 °C",
+    "process": "SLM（125 W，480 mm/s），氮气中 1000 °C 保温 2 h，平均 0.04 °C/s 冷却",
+    "structure": "α′ 分解，片层 α + β，片层宽度约 5.7 µm",
+    "condition": "垂直成形方向压缩，10⁻³ s⁻¹，5 件均值，温度和标准未核实",
+    "evidence": [
+      {
+        "location": "§2.1–2.2 粉末与打印参数，§2.5 压缩试验。牌号按 §2.1 和图 4，§2.3 首句误写疑点待核",
+        "quote": "Ti-6Al-4V ELI"
+      },
+      {
+        "location": "§2.3 热处理第 2 句",
+        "quote": "1000 °C for 2 h"
+      },
+      {
+        "location": "§3.3 图 4f，§3.4 末段",
+        "quote": "2.2 μm vs. 5.7 μm"
+      }
+    ],
+    "row": {
+      "location": "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度",
+      "headers": ["UCS (MPa)"],
+      "cells": ["1182"]
+    }
+  },
+  {
+    "pmc": "PMC11433528",
+    "sample": "S5",
+    "process": "SLM（180 W，1200 mm/s，扫描间距 0.1 mm，层厚 0.03 mm），原始态",
+    "structure": "原 β 柱状晶内针状 α′ 马氏体，未熔合孔隙，相对密度 93.93%",
+    "condition": "室温拉伸，PN-EN ISO 6892-1:2020-05，5 件均值，标距 25 mm，取向未核实",
+    "evidence": [
+      {
+        "location": "表 1 粉末（Al 6.00、V 4.00，质量分数 %），表 2 S5，§2.8 试验",
+        "quote": "Ti-6Al-4V"
+      },
+      {
+        "location": "表 3 Ti-6Al-4V S5，§3.1 图 6，§3.4 图 14、15A",
+        "quote": "lack-of-fusion"
+      }
+    ],
+    "row": {
+      "location": "表 6 Ti-6Al-4V 分组 S5，Rp0.2、Rm、A25mm 三列",
+      "headers": ["YS (MPa)", "UTS (MPa)", "EL (%)"],
+      "cells": ["601 ± 20", "755 ± 25", "0.8 ± 0.1"]
+    }
+  },
+  {
+    "pmc": "PMC11433528",
+    "sample": "S8",
+    "process": "SLM（250 W，1200 mm/s，扫描间距 0.1 mm，层厚 0.03 mm），原始态",
+    "structure": "原 β 柱状晶内针状 α′ 马氏体，相对密度 98.42%",
+    "condition": "室温拉伸，PN-EN ISO 6892-1:2020-05，5 件均值，标距 25 mm，取向未核实",
+    "evidence": [
+      {
+        "location": "表 1 粉末（Al 6.00、V 4.00，质量分数 %），表 2 S8，§2.8 试验",
+        "quote": "Ti-6Al-4V"
+      },
+      {
+        "location": "表 3 Ti-6Al-4V S8，§3.1 图 7，§3.4 图 14、15A",
+        "quote": "metastable α’-phase martensite"
+      }
+    ],
+    "row": {
+      "location": "表 6 Ti-6Al-4V 分组 S8，Rp0.2、Rm、A25mm 三列",
+      "headers": ["YS (MPa)", "UTS (MPa)", "EL (%)"],
+      "cells": ["649 ± 40", "805 ± 38", "1.3 ± 0.2"]
+    }
+  },
+  {
+    "pmc": "PMC6356939",
+    "sample": "As-built",
+    "process": "SLM（135 W，800 mm/s，层厚 30 µm），原始态",
+    "structure": "针状 α′ 马氏体 28.50%，α 71.50%，β 0%",
+    "condition": "室温拉伸，edge 取向，2 mm/min，标距 12 mm，标准未核实。维氏硬度 500 gf，5 s",
+    "evidence": [
+      {
+        "location": "表 1–2 粉末（Al 6.25、V 3.90，质量分数 %）与打印，§2 和 §3.2.1 试验",
+        "quote": "edge oriented samples"
+      },
+      {
+        "location": "图 5a，表 3 As-built 行，依次为 α′、α、β",
+        "quote": "28.50 | 71.50 | 0"
+      }
+    ],
+    "row": {
+      "location": "表 4 As-built 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集",
+      "headers": ["YS (MPa)", "UTS (MPa)", "Hardness (HV)"],
+      "cells": ["1142 ± 17", "1235 ± 37", "395 ± 21"]
+    }
+  },
+  {
+    "pmc": "PMC6356939",
+    "sample": "Stress relieving",
+    "process": "SLM（135 W，800 mm/s，层厚 30 µm），氮气中 1003 K 去应力 2 h，炉冷",
+    "structure": "部分 α′ 分解，α′ 9.90%，α 79.55%，β 10.55%",
+    "condition": "室温拉伸，edge 取向，2 mm/min，标距 12 mm，标准未核实。维氏硬度 500 gf，5 s",
+    "evidence": [
+      {
+        "location": "表 1–2 粉末（Al 6.25、V 3.90，质量分数 %）与打印，§2 热处理及试验，§3.2.1 取向",
+        "quote": "1003 K for 2 h"
+      },
+      {
+        "location": "图 5b，表 3 Stress relieving 行，依次为 α′、α、β",
+        "quote": "9.90 | 79.55 | 10.55"
+      }
+    ],
+    "row": {
+      "location": "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集",
+      "headers": ["YS (MPa)", "UTS (MPa)", "Hardness (HV)"],
+      "cells": ["1057 ± 25", "1130 ± 30", "390 ± 18"]
+    }
+  },
+  {
+    "pmc": "PMC12787245",
+    "sample": "S0-as-build",
+    "process": "SLM（250 W，1200 mm/s，扫描间距 0.1 mm，层厚 0.03 mm），原始态",
+    "structure": "原 β 柱状晶内细针状 α′ 马氏体",
+    "condition": "室温拉伸，平行成形方向，ISO 6892-1:2020-05，§2.3 与 §2.4.5 试样数不一致，标距未核实",
+    "evidence": [
+      {
+        "location": "表 1 粉末（Al 6.00、V 4.00，质量分数 %），表 2 工艺，§2.4.5 拉伸",
+        "quote": "parallel to the build direction"
+      },
+      {
+        "location": "§3.4 图 2 的 S0 组，§3.5 表 9 后首段",
+        "quote": "acicular α′ martensitic microstructure"
+      }
+    ],
+    "row": {
+      "location": "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列",
+      "headers": ["UTS (MPa)", "EL (%)"],
+      "cells": ["914 ± 5", "3.4 ± 0.6"]
+    }
+  },
+  {
+    "pmc": "PMC12787245",
+    "sample": "S2-900",
+    "process": "SLM（250 W，1200 mm/s），氩气中 900 °C 退火 1 h，500 °C 时效 4 h，炉冷",
+    "structure": "保留柱状晶，细小 α + β 组织",
+    "condition": "室温拉伸，平行成形方向，ISO 6892-1:2020-05，§2.3 与 §2.4.5 试样数不一致，标距未核实",
+    "evidence": [
+      {
+        "location": "表 1 Ti-6Al-4V 粉末，表 2–3 S2_900，§2.4.5 拉伸。§2.3 与表 3 的炉冷速度不一致，暂不采集速度",
+        "quote": "900 °C/1 h"
+      },
+      {
+        "location": "§3.4 图 2 的 S2-900 组，§3.5 表 9 后首段",
+        "quote": "columnar grain structure is preserved"
+      }
+    ],
+    "row": {
+      "location": "表 9 Ti-6Al-4V 分组 S2-900 行，Rm 和 A 两列",
+      "headers": ["UTS (MPa)", "EL (%)"],
+      "cells": ["832 ± 5", "4.8 ± 0.5"]
+    }
+  },
+  {
+    "pmc": "PMC12787245",
+    "sample": "S4-1000",
+    "process": "SLM（250 W，1200 mm/s），氩气中 1000 °C 退火 1 h，500 °C 时效 4 h，炉冷",
+    "structure": "转为等轴晶，片层 α + β 组织",
+    "condition": "室温拉伸，平行成形方向，ISO 6892-1:2020-05，§2.3 与 §2.4.5 试样数不一致，标距未核实",
+    "evidence": [
+      {
+        "location": "表 1 Ti-6Al-4V 粉末，表 2–3 S4_1000，§2.4.5 拉伸。§2.3 与表 3 的炉冷速度不一致，暂不采集速度",
+        "quote": "1000 °C/1 h"
+      },
+      {
+        "location": "§3.4 图 2 的 S4-1000 组，图 4 后段落",
+        "quote": "lamellar α + β structure"
+      }
+    ],
+    "row": {
+      "location": "表 9 Ti-6Al-4V 分组 S4-1000 行，Rm 和 A 两列",
+      "headers": ["UTS (MPa)", "EL (%)"],
+      "cells": ["710 ± 18", "3.2 ± 0.4"]
+    }
+  }
+]

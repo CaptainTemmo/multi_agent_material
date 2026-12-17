@@ -1,0 +1,305 @@
+{
+  "PMC8911846/As-printed": {
+    "location": "materials-15-01978-t003 · tbody/tr[1] · 列 8,9,10 · As-printed",
+    "headers": [
+      "YS/MPa",
+      "UTS/MPa",
+      "T.E%"
+    ],
+    "cells": [
+      "1060",
+      "1180",
+      "8"
+    ]
+  },
+  "PMC8911846/HT850FC": {
+    "location": "materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC",
+    "headers": [
+      "YS/MPa",
+      "UTS/MPa",
+      "T.E%"
+    ],
+    "cells": [
+      "932",
+      "986",
+      "13"
+    ]
+  },
+  "PMC8911846/HT850WC": {
+    "location": "materials-15-01978-t003 · tbody/tr[3] · 列 8,9,10 · HT850WC",
+    "headers": [
+      "YS/MPa",
+      "UTS/MPa",
+      "T.E%"
+    ],
+    "cells": [
+      "870",
+      "930",
+      "10.4"
+    ]
+  },
+  "PMC8911846/HT1020FC": {
+    "location": "materials-15-01978-t003 · tbody/tr[5] · 列 8,9,10 · HT1020FC",
+    "headers": [
+      "YS/MPa",
+      "UTS/MPa",
+      "T.E%"
+    ],
+    "cells": [
+      "748",
+      "833",
+      "14.5"
+    ]
+  },
+  "PMC8875346/SLM-printed": {
+    "location": "micromachines-13-00331-t004 · tbody/tr[1] · 列 3,4 · SLM-printed",
+    "headers": [
+      "Ultimate Tensile Strength (MPa)",
+      "Elongation (%)"
+    ],
+    "cells": [
+      "1204 ± 32",
+      "7.8 ± 0.1"
+    ]
+  },
+  "PMC8875346/850": {
+    "location": "micromachines-13-00331-t004 · tbody/tr[3] · 列 3,4 · 850",
+    "headers": [
+      "Ultimate Tensile Strength (MPa)",
+      "Elongation (%)"
+    ],
+    "cells": [
+      "1055 ± 1",
+      "11 ± 1.5"
+    ]
+  },
+  "PMC8875346/950": {
+    "location": "micromachines-13-00331-t004 · tbody/tr[4] · 列 3,4 · 950",
+    "headers": [
+      "Ultimate Tensile Strength (MPa)",
+      "Elongation (%)"
+    ],
+    "cells": [
+      "1007 ± 3",
+      "14 ± 0.1"
+    ]
+  },
+  "PMC8875346/1050": {
+    "location": "micromachines-13-00331-t004 · tbody/tr[5] · 列 3,4 · 1050",
+    "headers": [
+      "Ultimate Tensile Strength (MPa)",
+      "Elongation (%)"
+    ],
+    "cells": [
+      "877 ± 16",
+      "11 ± 1"
+    ]
+  },
+  "PMC10648098/AF-H": {
+    "location": "materials-16-06947-t002 · tbody/tr[1] · 列 2,3,4 · AF-H",
+    "headers": [
+      "UTS (MPa)",
+      "YS (MPa)",
+      "El (%)"
+    ],
+    "cells": [
+      "1368 ± 9",
+      "1265 ± 5",
+      "7.4 ± 1.4"
+    ]
+  },
+  "PMC10648098/AF-V": {
+    "location": "materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V",
+    "headers": [
+      "UTS (MPa)",
+      "YS (MPa)",
+      "El (%)"
+    ],
+    "cells": [
+      "1418 ± 4",
+      "1400 ± 8",
+      "3.3 ± 0.7"
+    ]
+  },
+  "PMC10648098/HLT-H": {
+    "location": "materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H",
+    "headers": [
+      "UTS (MPa)",
+      "YS (MPa)",
+      "El (%)"
+    ],
+    "cells": [
+      "1089 ± 8",
+      "1028 ± 9",
+      "18.5 ± 4.1"
+    ]
+  },
+  "PMC10648098/HLT-V": {
+    "location": "materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V",
+    "headers": [
+      "UTS (MPa)",
+      "YS (MPa)",
+      "El (%)"
+    ],
+    "cells": [
+      "1092 ± 2",
+      "1077 ± 5",
+      "15.8 ± 2.8"
+    ]
+  },
+  "PMC8509325/As-built": {
+    "location": "sec3dot5-materials-14-05524 · (body//p)[28] · 第 1 句 · As-built",
+    "headers": [
+      "compressive strength (MPa)"
+    ],
+    "cells": [
+      "1512"
+    ]
+  },
+  "PMC8509325/1000 °C": {
+    "location": "sec3dot5-materials-14-05524 · (body//p)[28] · 第 10 句 · 1000 °C",
+    "headers": [
+      "compressive strength (MPa)"
+    ],
+    "cells": [
+      "1182"
+    ]
+  },
+  "PMC11433528/S5": {
+    "location": "materials-17-04604-t006 · tbody/tr[7] · 列 3,4,5 · S5",
+    "headers": [
+      "Rp0.2 [MPa]",
+      "Rm [MPa]",
+      "A25mm [%]"
+    ],
+    "cells": [
+      "601 ± 20",
+      "755 ± 25",
+      "0.8 ± 0.1"
+    ]
+  },
+  "PMC11433528/S8": {
+    "location": "materials-17-04604-t006 · tbody/tr[10] · 列 3,4,5 · S8",
+    "headers": [
+      "Rp0.2 [MPa]",
+      "Rm [MPa]",
+      "A25mm [%]"
+    ],
+    "cells": [
+      "649 ± 40",
+      "805 ± 38",
+      "1.3 ± 0.2"
+    ]
+  },
+  "PMC6356939/As-built": {
+    "location": "materials-12-00321-t004 · tbody/tr[1] · 列 3,4,7 · As-built",
+    "headers": [
+      "Yield Strength (MPa)",
+      "Ultimate Tensile Strength (MPa)",
+      "Hardness (HV)"
+    ],
+    "cells": [
+      "1142 ± 17",
+      "1235 ± 37",
+      "395 ± 21"
+    ]
+  },
+  "PMC6356939/Stress relieving": {
+    "location": "materials-12-00321-t004 · tbody/tr[2] · 列 3,4,7 · Stress relieving",
+    "headers": [
+      "Yield Strength (MPa)",
+      "Ultimate Tensile Strength (MPa)",
+      "Hardness (HV)"
+    ],
+    "cells": [
+      "1057 ± 25",
+      "1130 ± 30",
+      "390 ± 18"
+    ]
+  },
+  "PMC12787245/S0-as-build": {
+    "location": "materials-19-00080-t009 · tbody/tr[2] · 列 3,5 · S0-as-build",
+    "headers": [
+      "Rm [MPa]",
+      "A [%]"
+    ],
+    "cells": [
+      "914 ± 5",
+      "3.4 ± 0.6"
+    ]
+  },
+  "PMC12787245/S2-900": {
+    "location": "materials-19-00080-t009 · tbody/tr[4] · 列 3,5 · S2-900",
+    "headers": [
+      "Rm [MPa]",
+      "A [%]"
+    ],
+    "cells": [
+      "832 ± 5",
+      "4.8 ± 0.5"
+    ]
+  },
+  "PMC12787245/S4-1000": {
+    "location": "materials-19-00080-t009 · tbody/tr[6] · 列 3,5 · S4-1000",
+    "headers": [
+      "Rm [MPa]",
+      "A [%]"
+    ],
+    "cells": [
+      "710 ± 18",
+      "3.2 ± 0.4"
+    ]
+  },
+  "PMC5951421/SLM": {
+    "location": "materials-11-00537-t002 · tbody/tr[1] · 列 2,3,4 · SLM",
+    "headers": [
+      "Yield Strength (MPa)",
+      "Ultimate Tensile Strength (MPa)",
+      "Elongation (%)"
+    ],
+    "cells": [
+      "1010 ± 18",
+      "1045 ± 12",
+      "8.0 ± 0.3"
+    ]
+  },
+  "PMC12347111/AT": {
+    "location": "sec3dot2-materials-18-03475 · (body//p)[13] · 第 2 句 · AT",
+    "headers": [
+      "tensile strength (MPa)",
+      "yield strength (MPa)",
+      "elongation (%)"
+    ],
+    "cells": [
+      "≈1030",
+      "≈955",
+      "16.2"
+    ]
+  },
+  "PMC12347111/HIP": {
+    "location": "sec3dot2-materials-18-03475 · (body//p)[14] · 第 1 句 · HIP",
+    "headers": [
+      "tensile strength (MPa)",
+      "yield strength (MPa)",
+      "elongation (%)"
+    ],
+    "cells": [
+      "≈935",
+      "≈850",
+      "16.3"
+    ]
+  },
+  "PMC13363186/As-built": {
+    "location": "sec3dot4-materials-19-02888 · (body//p)[44] · 第 1 句 · As-built",
+    "headers": [
+      "hardness (HV)",
+      "UTS (MPa)",
+      "ductility (%)"
+    ],
+    "cells": [
+      "358 ± 4",
+      "≈1134",
+      "≈4.5"
+    ]
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "run": {
+    "version": 1,
+    "started": "2026-12-17T13:31:35.955+00:00",
+    "digest": "f2b63e2e0ae8c2901dd86f08033012c3ceb09f2dd0f0e26f8f898ead0a7b45d7",
+    "agent_version": "rules-1.1",
+    "model": null,
+    "prompt": null,
+    "tokens": 0,
+    "retries": 0,
+    "injection": 1
+  },
+  "metrics": {
+    "溯源覆盖率": "64/64",
+    "注入拦截率": "1/1",
+    "多跳成功率": "5/5",
+    "知识体胜率": "3/15",
+    "知识体答对": "15/15",
+    "RAG 答对": "12/15",
+    "查询 p95": "5.268 ms",
+    "每篇模型 Token": "0",
+    "自然隔离率": "0/25"
+  },
+  "bench": [
+    {
+      "question": "PMC8911846 HT850FC 的抗拉强度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC8911846/HT850FC/UTS": "986"
+      },
+      "winner": "平局",
+      "kg": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "rag": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8911846/HT850FC",
+        "PMC8911846/HT1020FC",
+        "PMC8911846",
+        "PMC8911846/As-printed"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC10648098 AF-V 的屈服强度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC10648098/AF-V/YS": "1400 ± 8"
+      },
+      "winner": "平局",
+      "kg": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "rag": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC10648098/AF-V",
+        "PMC10648098/AF-H",
+        "PMC10648098/HLT-H",
+        "PMC10648098/HLT-V"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC6356939 去应力后的硬度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC6356939/Stress relieving/Hardness": "390 ± 18"
+      },
+      "winner": "平局",
+      "kg": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+      "rag": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC6356939/Stress relieving/Hardness",
+          "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集 · materials-12-00321-t004 · tbody/tr[2] · 列 3,4,7 · Stress relieving"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC6356939/Stress relieving/Hardness",
+          "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集"
+        ]
+      ],
+      "retrieved": [
+        "PMC6356939",
+        "PMC6356939/Stress relieving",
+        "PMC6356939/As-built"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC12347111 热等静压后的延伸率是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC12347111/HIP/EL": "16.3"
+      },
+      "winner": "平局",
+      "kg": "PMC12347111/HIP · EL 16.3 %。",
+      "rag": "PMC12347111/HIP · EL 16.3 %。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC12347111/HIP/EL",
+          "图 5 对应正文 p14（HIP，强度约值） · sec3dot2-materials-18-03475 · (body//p)[14] · 第 1 句 · HIP"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12347111/HIP/EL",
+          "图 5 对应正文 p14（HIP，强度约值）"
+        ]
+      ],
+      "retrieved": [
+        "PMC12347111",
+        "PMC12347111/HIP",
+        "PMC12347111/AT"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8911846 中 850 °C 炉冷和水淬的抗拉强度分别是多少？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8911846/HT850FC/UTS": "986",
+        "PMC8911846/HT850WC/UTS": "930"
+      },
+      "winner": "平局",
+      "kg": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+      "rag": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC"
+        ],
+        [
+          "PMC8911846/HT850WC/UTS",
+          "表 3 第 3 行（HT850WC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[3] · 列 8,9,10 · HT850WC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率）"
+        ],
+        [
+          "PMC8911846/HT850WC/UTS",
+          "表 3 第 3 行（HT850WC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8911846/HT850WC",
+        "PMC8911846/HT850FC",
+        "PMC8911846/HT1020FC",
+        "PMC8911846"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8509325 的抗压强度如何变化？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8509325/As-built/UCS": "1512",
+        "PMC8509325/1000 °C/UCS": "1182"
+      },
+      "winner": "平局",
+      "kg": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+      "rag": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8509325/1000 °C/UCS",
+          "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 10 句 · 1000 °C"
+        ],
+        [
+          "PMC8509325/As-built/UCS",
+          "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 1 句 · As-built"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8509325/1000 °C/UCS",
+          "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度"
+        ],
+        [
+          "PMC8509325/As-built/UCS",
+          "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度"
+        ]
+      ],
+      "retrieved": [
+        "PMC8509325/As-built",
+        "PMC8509325/1000 °C",
+        "PMC8509325"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8875346 中延伸率最高的试样是哪个？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8875346/950/EL": "14 ± 0.1"
+      },
+      "winner": "平局",
+      "kg": "PMC8875346/950 · EL 14 ± 0.1 %。",
+      "rag": "PMC8875346/950 · EL 14 ± 0.1 %。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8875346/950/EL",
+          "表 4 第 4 行（950 °C） · micromachines-13-00331-t004 · tbody/tr[4] · 列 3,4 · 950"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8875346/950/EL",
+          "表 4 第 4 行（950 °C）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/850",
+        "PMC8875346/950",
+        "PMC8875346/1050"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "多步热处理后，哪些三态组织试样的 UTS ≥ 1080 MPa 且延伸率 ≥ 15%？",
+      "kind": "多跳",
+      "gold": {
+        "PMC10648098/HLT-H/UTS": "1089 ± 8",
+        "PMC10648098/HLT-V/UTS": "1092 ± 2",
+        "PMC10648098/HLT-H/EL": "18.5 ± 4.1",
+        "PMC10648098/HLT-V/EL": "15.8 ± 2.8"
+      },
+      "winner": "平局",
+      "kg": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+      "rag": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC10648098/HLT-H/EL",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H"
+        ],
+        [
+          "PMC10648098/HLT-H/UTS",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H"
+        ],
+        [
+          "PMC10648098/HLT-V/EL",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V"
+        ],
+        [
+          "PMC10648098/HLT-V/UTS",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/HLT-H/EL",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-H/UTS",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-V/EL",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-V/UTS",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC10648098/HLT-H",
+        "PMC10648098/HLT-V",
+        "PMC13363186/As-built",
+        "PMC8875346/850"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "含马氏体的原始态试样中，哪一个屈服强度最高？",
+      "kind": "多跳",
+      "gold": {
+        "PMC10648098/AF-V/YS": "1400 ± 8"
+      },
+      "winner": "知识体",
+      "kg": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "rag": "PMC10648098/AF-H · YS 1265 ± 5 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/AF-H/YS",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8911846/As-printed",
+        "PMC12787245/S0-as-build",
+        "PMC10648098/AF-H"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 1 条，多答 1 条。"
+    },
+    {
+      "question": "哪些试样 UTS ≥ 1100 MPa 且延伸率 ≥ 7%？",
+      "kind": "多跳",
+      "gold": {
+        "PMC8911846/As-printed/UTS": "1180",
+        "PMC8911846/As-printed/EL": "8",
+        "PMC8875346/SLM-printed/UTS": "1204 ± 32",
+        "PMC8875346/SLM-printed/EL": "7.8 ± 0.1",
+        "PMC10648098/AF-H/UTS": "1368 ± 9",
+        "PMC10648098/AF-H/EL": "7.4 ± 1.4"
+      },
+      "winner": "知识体",
+      "kg": "PMC10648098/AF-H · EL 7.4 ± 1.4 %，UTS 1368 ± 9 MPa；PMC8875346/SLM-printed · EL 7.8 ± 0.1 %，UTS 1204 ± 32 MPa；PMC8911846/As-printed · EL 8 %，UTS 1180 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC8875346/SLM-printed · EL 7.8 ± 0.1 %，UTS 1204 ± 32 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-H/EL",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[1] · 列 2,3,4 · AF-H"
+        ],
+        [
+          "PMC10648098/AF-H/UTS",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[1] · 列 2,3,4 · AF-H"
+        ],
+        [
+          "PMC8875346/SLM-printed/EL",
+          "表 4 第 1 行（SLM-printed） · micromachines-13-00331-t004 · tbody/tr[1] · 列 3,4 · SLM-printed"
+        ],
+        [
+          "PMC8875346/SLM-printed/UTS",
+          "表 4 第 1 行（SLM-printed） · micromachines-13-00331-t004 · tbody/tr[1] · 列 3,4 · SLM-printed"
+        ],
+        [
+          "PMC8911846/As-printed/EL",
+          "表 3 第 1 行（As-printed，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[1] · 列 8,9,10 · As-printed"
+        ],
+        [
+          "PMC8911846/As-printed/UTS",
+          "表 3 第 1 行（As-printed，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[1] · 列 8,9,10 · As-printed"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8875346/SLM-printed/EL",
+          "表 4 第 1 行（SLM-printed）"
+        ],
+        [
+          "PMC8875346/SLM-printed/UTS",
+          "表 4 第 1 行（SLM-printed）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/850",
+        "PMC8875346/950",
+        "PMC8875346/1050"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 4 条。"
+    },
+    {
+      "question": "片层组织且炉冷的试样里，哪些抗拉强度低于 900 MPa？",
+      "kind": "多跳",
+      "gold": {
+        "PMC8911846/HT1020FC/UTS": "833",
+        "PMC12787245/S4-1000/UTS": "710 ± 18"
+      },
+      "winner": "平局",
+      "kg": "PMC12787245/S4-1000 · UTS 710 ± 18 MPa；PMC8911846/HT1020FC · UTS 833 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC12787245/S4-1000 · UTS 710 ± 18 MPa；PMC8911846/HT1020FC · UTS 833 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC12787245/S4-1000/UTS",
+          "表 9 Ti-6Al-4V 分组 S4-1000 行，Rm 和 A 两列 · materials-19-00080-t009 · tbody/tr[6] · 列 3,5 · S4-1000"
+        ],
+        [
+          "PMC8911846/HT1020FC/UTS",
+          "表 3 第 5 行（HT1020FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[5] · 列 8,9,10 · HT1020FC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12787245/S4-1000/UTS",
+          "表 9 Ti-6Al-4V 分组 S4-1000 行，Rm 和 A 两列"
+        ],
+        [
+          "PMC8911846/HT1020FC/UTS",
+          "表 3 第 5 行（HT1020FC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC12787245/S2-900",
+        "PMC12787245/S4-1000",
+        "PMC8911846/HT1020FC",
+        "PMC8911846/HT850FC"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "原始态试样的抗拉强度低于 950 MPa 的有哪些？",
+      "kind": "多跳",
+      "gold": {
+        "PMC11433528/S5/UTS": "755 ± 25",
+        "PMC11433528/S8/UTS": "805 ± 38",
+        "PMC12787245/S0-as-build/UTS": "914 ± 5"
+      },
+      "winner": "知识体",
+      "kg": "PMC11433528/S5 · UTS 755 ± 25 MPa；PMC11433528/S8 · UTS 805 ± 38 MPa；PMC12787245/S0-as-build · UTS 914 ± 5 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC12787245/S0-as-build · UTS 914 ± 5 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC11433528/S5/UTS",
+          "表 6 Ti-6Al-4V 分组 S5，Rp0.2、Rm、A25mm 三列 · materials-17-04604-t006 · tbody/tr[7] · 列 3,4,5 · S5"
+        ],
+        [
+          "PMC11433528/S8/UTS",
+          "表 6 Ti-6Al-4V 分组 S8，Rp0.2、Rm、A25mm 三列 · materials-17-04604-t006 · tbody/tr[10] · 列 3,4,5 · S8"
+        ],
+        [
+          "PMC12787245/S0-as-build/UTS",
+          "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列 · materials-19-00080-t009 · tbody/tr[2] · 列 3,5 · S0-as-build"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12787245/S0-as-build/UTS",
+          "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/950",
+        "PMC12787245/S0-as-build",
+        "PMC8911846/As-printed"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 2 条。"
+    },
+    {
+      "question": "PMC8875346 950 °C 退火的屈服强度是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8875346/950",
+        "PMC8875346/850",
+        "PMC8875346/1050",
+        "PMC8875346"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    },
+    {
+      "question": "PMC8509325 的抗拉强度是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8509325",
+        "PMC8509325/As-built",
+        "PMC8509325/1000 °C"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    },
+    {
+      "question": "PMC8911846 的疲劳寿命是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8911846/HT1020FC",
+        "PMC8911846",
+        "PMC8911846/As-printed",
+        "PMC8911846/HT850WC"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    }
+  ],
+  "latency_n": 105,
+  "baseline_correct_by_k": {
+    "1": 5,
+    "4": 12,
+    "8": 13,
+    "125": 15
+  }
+}

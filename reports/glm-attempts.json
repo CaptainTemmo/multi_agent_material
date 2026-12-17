@@ -1,0 +1,358 @@
+{
+  "all_online": {
+    "attempts": 201,
+    "ok": 120,
+    "retries": 79,
+    "errors": {
+      "HTTP 429 / 1305": 77,
+      "TimeoutError": 2,
+      "HTTP 429 / 1302": 2
+    },
+    "usage_missing": 81,
+    "prompt_tokens": 65900,
+    "completion_tokens": 6466,
+    "reported_tokens": 72366,
+    "request_ms": 770452
+  },
+  "per_experiment": {
+    "live01": {
+      "attempts": 3,
+      "ok": 0,
+      "retries": 2,
+      "errors": {
+        "HTTP 429 / 1305": 3
+      },
+      "usage_missing": 3,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reported_tokens": 0,
+      "request_ms": 1856
+    },
+    "live02": {
+      "attempts": 8,
+      "ok": 0,
+      "retries": 7,
+      "errors": {
+        "HTTP 429 / 1305": 8
+      },
+      "usage_missing": 8,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reported_tokens": 0,
+      "request_ms": 14685
+    },
+    "live03": {
+      "attempts": 8,
+      "ok": 4,
+      "retries": 4,
+      "errors": {
+        "HTTP 429 / 1305": 4
+      },
+      "usage_missing": 4,
+      "prompt_tokens": 4563,
+      "completion_tokens": 236,
+      "reported_tokens": 4799,
+      "request_ms": 21229
+    },
+    "live04": {
+      "attempts": 12,
+      "ok": 7,
+      "retries": 5,
+      "errors": {
+        "HTTP 429 / 1305": 4,
+        "TimeoutError": 1
+      },
+      "usage_missing": 5,
+      "prompt_tokens": 6838,
+      "completion_tokens": 423,
+      "reported_tokens": 7261,
+      "request_ms": 110421
+    },
+    "live05": {
+      "attempts": 124,
+      "ok": 81,
+      "retries": 43,
+      "errors": {
+        "HTTP 429 / 1305": 43
+      },
+      "usage_missing": 43,
+      "prompt_tokens": 40218,
+      "completion_tokens": 4963,
+      "reported_tokens": 45181,
+      "request_ms": 479231
+    },
+    "final": {
+      "attempts": 46,
+      "ok": 28,
+      "retries": 18,
+      "errors": {
+        "HTTP 429 / 1305": 15,
+        "TimeoutError": 1,
+        "HTTP 429 / 1302": 2
+      },
+      "usage_missing": 18,
+      "prompt_tokens": 14281,
+      "completion_tokens": 844,
+      "reported_tokens": 15125,
+      "request_ms": 143030
+    }
+  },
+  "per_model": {
+    "glm-4.7-flash": {
+      "attempts": 138,
+      "ok": 58,
+      "retries": 16,
+      "errors": {
+        "HTTP 429 / 1305": 77,
+        "TimeoutError": 1,
+        "HTTP 429 / 1302": 2
+      },
+      "usage_missing": 80,
+      "prompt_tokens": 32811,
+      "completion_tokens": 2702,
+      "reported_tokens": 35513,
+      "request_ms": 473825
+    },
+    "glm-4-flash-250414": {
+      "attempts": 63,
+      "ok": 62,
+      "retries": 63,
+      "errors": {
+        "TimeoutError": 1
+      },
+      "usage_missing": 1,
+      "prompt_tokens": 33089,
+      "completion_tokens": 3764,
+      "reported_tokens": 36853,
+      "request_ms": 296627
+    },
+    "glm-4.6v-flash": {
+      "attempts": 0,
+      "ok": 0,
+      "retries": 0,
+      "errors": {},
+      "usage_missing": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reported_tokens": 0,
+      "request_ms": 0
+    }
+  },
+  "per_role": {
+    "ConflictArbiter": {
+      "attempts": 3,
+      "ok": 2,
+      "retries": 1,
+      "errors": {
+        "HTTP 429 / 1305": 1
+      },
+      "usage_missing": 1,
+      "prompt_tokens": 2263,
+      "completion_tokens": 63,
+      "reported_tokens": 2326,
+      "request_ms": 16110
+    },
+    "GLMExtractAgent": {
+      "attempts": 60,
+      "ok": 37,
+      "retries": 23,
+      "errors": {
+        "HTTP 429 / 1305": 21,
+        "TimeoutError": 1,
+        "HTTP 429 / 1302": 1
+      },
+      "usage_missing": 23,
+      "prompt_tokens": 14178,
+      "completion_tokens": 3894,
+      "reported_tokens": 18072,
+      "request_ms": 284126
+    },
+    "QueryPlanner": {
+      "attempts": 62,
+      "ok": 40,
+      "retries": 22,
+      "errors": {
+        "HTTP 429 / 1305": 21,
+        "HTTP 429 / 1302": 1
+      },
+      "usage_missing": 22,
+      "prompt_tokens": 17396,
+      "completion_tokens": 972,
+      "reported_tokens": 18368,
+      "request_ms": 154622
+    },
+    "SemanticVerifier": {
+      "attempts": 36,
+      "ok": 25,
+      "retries": 11,
+      "errors": {
+        "HTTP 429 / 1305": 11
+      },
+      "usage_missing": 11,
+      "prompt_tokens": 16567,
+      "completion_tokens": 629,
+      "reported_tokens": 17196,
+      "request_ms": 146188
+    },
+    "Supervisor": {
+      "attempts": 40,
+      "ok": 16,
+      "retries": 22,
+      "errors": {
+        "HTTP 429 / 1305": 23,
+        "TimeoutError": 1
+      },
+      "usage_missing": 24,
+      "prompt_tokens": 15496,
+      "completion_tokens": 908,
+      "reported_tokens": 16404,
+      "request_ms": 169406
+    }
+  },
+  "successful_responses_used": {
+    "by_model": {
+      "glm-4.7-flash": 47,
+      "glm-4-flash-250414": 50
+    },
+    "by_role": {
+      "ConflictArbiter": {
+        "attempts": 2,
+        "ok": 2,
+        "retries": 1,
+        "errors": {},
+        "usage_missing": 0,
+        "prompt_tokens": 2263,
+        "completion_tokens": 63,
+        "reported_tokens": 2326,
+        "request_ms": 14858
+      },
+      "GLMExtractAgent": {
+        "attempts": 35,
+        "ok": 35,
+        "retries": 20,
+        "errors": {},
+        "usage_missing": 0,
+        "prompt_tokens": 13396,
+        "completion_tokens": 3664,
+        "reported_tokens": 17060,
+        "request_ms": 211765
+      },
+      "QueryPlanner": {
+        "attempts": 20,
+        "ok": 20,
+        "retries": 10,
+        "errors": {},
+        "usage_missing": 0,
+        "prompt_tokens": 9198,
+        "completion_tokens": 462,
+        "reported_tokens": 9660,
+        "request_ms": 43331
+      },
+      "SemanticVerifier": {
+        "attempts": 25,
+        "ok": 25,
+        "retries": 11,
+        "errors": {},
+        "usage_missing": 0,
+        "prompt_tokens": 16567,
+        "completion_tokens": 629,
+        "reported_tokens": 17196,
+        "request_ms": 126685
+      },
+      "Supervisor": {
+        "attempts": 15,
+        "ok": 15,
+        "retries": 10,
+        "errors": {},
+        "usage_missing": 0,
+        "prompt_tokens": 14383,
+        "completion_tokens": 849,
+        "reported_tokens": 15232,
+        "request_ms": 73494
+      }
+    },
+    "build": {
+      "attempts": 77,
+      "ok": 77,
+      "retries": 42,
+      "errors": {},
+      "usage_missing": 0,
+      "prompt_tokens": 46609,
+      "completion_tokens": 5205,
+      "reported_tokens": 51814,
+      "request_ms": 426802
+    },
+    "queries": {
+      "attempts": 20,
+      "ok": 20,
+      "retries": 10,
+      "errors": {},
+      "usage_missing": 0,
+      "prompt_tokens": 9198,
+      "completion_tokens": 462,
+      "reported_tokens": 9660,
+      "request_ms": 43331
+    },
+    "build_tokens_per_paper": 518.14
+  },
+  "online_query_attempts": {
+    "attempts": 62,
+    "ok": 40,
+    "retries": 22,
+    "errors": {
+      "HTTP 429 / 1305": 21,
+      "HTTP 429 / 1302": 1
+    },
+    "usage_missing": 22,
+    "prompt_tokens": 17396,
+    "completion_tokens": 972,
+    "reported_tokens": 18368,
+    "request_ms": 154622
+  },
+  "first_pass_audit": {
+    "total": 25,
+    "raw_valid": 15,
+    "canonical_valid": 17,
+    "first_problem": {
+      "PMC8911846/As-printed": "UTS 列名、单位、顺序或唯一性不符",
+      "PMC8911846/HT850FC": "YS 列名、单位、顺序或唯一性不符",
+      "PMC8911846/HT850WC": "YS 列名、单位、顺序或唯一性不符",
+      "PMC10648098/AF-H": "UTS (MPa) 列名、单位、顺序或唯一性不符",
+      "PMC10648098/HLT-H": "UTS 候选 1081 MPa 与原始单元格 1089 ± 8 MPa 不符",
+      "PMC10648098/HLT-V": "UTS 候选 1090 MPa 与原始单元格 1092 ± 2 MPa 不符",
+      "PMC11433528/S8": "UTS 列名、单位、顺序或唯一性不符",
+      "PMC12787245/S0-as-build": "UTS 候选 909 MPa 与原始单元格 914 ± 5 MPa 不符",
+      "PMC12787245/S2-900": "UTS 候选 827 MPa 与原始单元格 832 ± 5 MPa 不符",
+      "PMC13363186/As-built": "Hardness 候选 1134 HV 与原始单元格 358 ± 4 HV 不符"
+    },
+    "published": 25,
+    "recovered_by_retry": [
+      "PMC10648098/HLT-H",
+      "PMC10648098/HLT-V",
+      "PMC11433528/S8",
+      "PMC12787245/S0-as-build",
+      "PMC12787245/S2-900",
+      "PMC13363186/As-built",
+      "PMC8911846/HT850FC",
+      "PMC8911846/HT850WC"
+    ],
+    "quarantined": [],
+    "first_call_cost": {
+      "attempts": 25,
+      "ok": 25,
+      "retries": 16,
+      "errors": {},
+      "usage_missing": 0,
+      "prompt_tokens": 9239,
+      "completion_tokens": 2661,
+      "reported_tokens": 11900,
+      "request_ms": 152640
+    }
+  },
+  "papers_published": 10,
+  "facts_published": 64,
+  "extraction_model_per_fact": {
+    "GLMExtractAgent@glm-4.7-flash": 42,
+    "GLMExtractAgent@glm-4-flash-250414": 22
+  }
+}

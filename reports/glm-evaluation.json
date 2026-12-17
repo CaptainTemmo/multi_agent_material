@@ -1,0 +1,2255 @@
+{
+  "run": {
+    "version": 1,
+    "started": "2026-12-17T15:55:08.772+00:00",
+    "digest": "f2b63e2e0ae8c2901dd86f08033012c3ceb09f2dd0f0e26f8f898ead0a7b45d7",
+    "agent_version": "hybrid-2.1",
+    "model": "glm-4.7-flash",
+    "prompt": "glm-calls.jsonl",
+    "tokens": 5465,
+    "retries": 7,
+    "injection": 1
+  },
+  "metrics": {
+    "溯源覆盖率": "64/64",
+    "注入拦截率": "1/1",
+    "多跳成功率": "5/5",
+    "知识体胜率": "3/15",
+    "知识体答对": "15/15",
+    "RAG 答对": "12/15",
+    "查询 p95": "3.282 ms",
+    "每篇模型 Token": "54.65",
+    "自然隔离率": "0/25"
+  },
+  "bench": [
+    {
+      "question": "PMC8911846 HT850FC 的抗拉强度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC8911846/HT850FC/UTS": "986"
+      },
+      "winner": "平局",
+      "kg": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "rag": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8911846/HT850FC",
+        "PMC8911846/HT1020FC",
+        "PMC8911846",
+        "PMC8911846/As-printed"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC10648098 AF-V 的屈服强度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC10648098/AF-V/YS": "1400 ± 8"
+      },
+      "winner": "平局",
+      "kg": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "rag": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC10648098/AF-V",
+        "PMC10648098/AF-H",
+        "PMC10648098/HLT-H",
+        "PMC10648098/HLT-V"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC6356939 去应力后的硬度是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC6356939/Stress relieving/Hardness": "390 ± 18"
+      },
+      "winner": "平局",
+      "kg": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+      "rag": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC6356939/Stress relieving/Hardness",
+          "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集 · materials-12-00321-t004 · tbody/tr[2] · 列 3,4,7 · Stress relieving"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC6356939/Stress relieving/Hardness",
+          "表 4 Stress relieving 行，YS、UTS、硬度。表中 EL 与 §3.2.1 的断裂应变口径待核，暂不采集"
+        ]
+      ],
+      "retrieved": [
+        "PMC6356939",
+        "PMC6356939/Stress relieving",
+        "PMC6356939/As-built"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC12347111 热等静压后的延伸率是多少？",
+      "kind": "定位",
+      "gold": {
+        "PMC12347111/HIP/EL": "16.3"
+      },
+      "winner": "平局",
+      "kg": "PMC12347111/HIP · EL 16.3 %。",
+      "rag": "PMC12347111/HIP · EL 16.3 %。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC12347111/HIP/EL",
+          "图 5 对应正文 p14（HIP，强度约值） · sec3dot2-materials-18-03475 · (body//p)[14] · 第 1 句 · HIP"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12347111/HIP/EL",
+          "图 5 对应正文 p14（HIP，强度约值）"
+        ]
+      ],
+      "retrieved": [
+        "PMC12347111",
+        "PMC12347111/HIP",
+        "PMC12347111/AT"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8911846 中 850 °C 炉冷和水淬的抗拉强度分别是多少？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8911846/HT850FC/UTS": "986",
+        "PMC8911846/HT850WC/UTS": "930"
+      },
+      "winner": "平局",
+      "kg": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+      "rag": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[2] · 列 8,9,10 · HT850FC"
+        ],
+        [
+          "PMC8911846/HT850WC/UTS",
+          "表 3 第 3 行（HT850WC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[3] · 列 8,9,10 · HT850WC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8911846/HT850FC/UTS",
+          "表 3 第 2 行（HT850FC，T.E 为总延伸率）"
+        ],
+        [
+          "PMC8911846/HT850WC/UTS",
+          "表 3 第 3 行（HT850WC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8911846/HT850WC",
+        "PMC8911846/HT850FC",
+        "PMC8911846/HT1020FC",
+        "PMC8911846"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8509325 的抗压强度如何变化？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8509325/As-built/UCS": "1512",
+        "PMC8509325/1000 °C/UCS": "1182"
+      },
+      "winner": "平局",
+      "kg": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+      "rag": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8509325/1000 °C/UCS",
+          "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 10 句 · 1000 °C"
+        ],
+        [
+          "PMC8509325/As-built/UCS",
+          "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度 · sec3dot5-materials-14-05524 · (body//p)[28] · 第 1 句 · As-built"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8509325/1000 °C/UCS",
+          "§3.5 图 7 对应正文 p28，Lastly 引导句，1000 °C 抗压强度"
+        ],
+        [
+          "PMC8509325/As-built/UCS",
+          "§3.5 图 7 对应正文 p28 首句，As-built 抗压强度"
+        ]
+      ],
+      "retrieved": [
+        "PMC8509325/As-built",
+        "PMC8509325/1000 °C",
+        "PMC8509325"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "PMC8875346 中延伸率最高的试样是哪个？",
+      "kind": "条件比较",
+      "gold": {
+        "PMC8875346/950/EL": "14 ± 0.1"
+      },
+      "winner": "平局",
+      "kg": "PMC8875346/950 · EL 14 ± 0.1 %。",
+      "rag": "PMC8875346/950 · EL 14 ± 0.1 %。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC8875346/950/EL",
+          "表 4 第 4 行（950 °C） · micromachines-13-00331-t004 · tbody/tr[4] · 列 3,4 · 950"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8875346/950/EL",
+          "表 4 第 4 行（950 °C）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/850",
+        "PMC8875346/950",
+        "PMC8875346/1050"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "多步热处理后，哪些三态组织试样的 UTS ≥ 1080 MPa 且延伸率 ≥ 15%？",
+      "kind": "多跳",
+      "gold": {
+        "PMC10648098/HLT-H/UTS": "1089 ± 8",
+        "PMC10648098/HLT-V/UTS": "1092 ± 2",
+        "PMC10648098/HLT-H/EL": "18.5 ± 4.1",
+        "PMC10648098/HLT-V/EL": "15.8 ± 2.8"
+      },
+      "winner": "平局",
+      "kg": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+      "rag": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC10648098/HLT-H/EL",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H"
+        ],
+        [
+          "PMC10648098/HLT-H/UTS",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[7] · 列 2,3,4 · HLT-H"
+        ],
+        [
+          "PMC10648098/HLT-V/EL",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V"
+        ],
+        [
+          "PMC10648098/HLT-V/UTS",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[8] · 列 2,3,4 · HLT-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/HLT-H/EL",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-H/UTS",
+          "§3.4 表 2 的 HLT-H 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-V/EL",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率）"
+        ],
+        [
+          "PMC10648098/HLT-V/UTS",
+          "§3.4 表 2 的 HLT-V 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC10648098/HLT-H",
+        "PMC10648098/HLT-V",
+        "PMC13363186/As-built",
+        "PMC8875346/850"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "含马氏体的原始态试样中，哪一个屈服强度最高？",
+      "kind": "多跳",
+      "gold": {
+        "PMC10648098/AF-V/YS": "1400 ± 8"
+      },
+      "winner": "知识体",
+      "kg": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "rag": "PMC10648098/AF-H · YS 1265 ± 5 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-V/YS",
+          "§3.4 表 2 的 AF-V 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[2] · 列 2,3,4 · AF-V"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC10648098/AF-H/YS",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8911846/As-printed",
+        "PMC12787245/S0-as-build",
+        "PMC10648098/AF-H"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 1 条，多答 1 条。"
+    },
+    {
+      "question": "哪些试样 UTS ≥ 1100 MPa 且延伸率 ≥ 7%？",
+      "kind": "多跳",
+      "gold": {
+        "PMC8911846/As-printed/UTS": "1180",
+        "PMC8911846/As-printed/EL": "8",
+        "PMC8875346/SLM-printed/UTS": "1204 ± 32",
+        "PMC8875346/SLM-printed/EL": "7.8 ± 0.1",
+        "PMC10648098/AF-H/UTS": "1368 ± 9",
+        "PMC10648098/AF-H/EL": "7.4 ± 1.4"
+      },
+      "winner": "知识体",
+      "kg": "PMC10648098/AF-H · EL 7.4 ± 1.4 %，UTS 1368 ± 9 MPa；PMC8875346/SLM-printed · EL 7.8 ± 0.1 %，UTS 1204 ± 32 MPa；PMC8911846/As-printed · EL 8 %，UTS 1180 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC8875346/SLM-printed · EL 7.8 ± 0.1 %，UTS 1204 ± 32 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC10648098/AF-H/EL",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[1] · 列 2,3,4 · AF-H"
+        ],
+        [
+          "PMC10648098/AF-H/UTS",
+          "§3.4 表 2 的 AF-H 行（El 列区别于正文均匀延伸率） · materials-16-06947-t002 · tbody/tr[1] · 列 2,3,4 · AF-H"
+        ],
+        [
+          "PMC8875346/SLM-printed/EL",
+          "表 4 第 1 行（SLM-printed） · micromachines-13-00331-t004 · tbody/tr[1] · 列 3,4 · SLM-printed"
+        ],
+        [
+          "PMC8875346/SLM-printed/UTS",
+          "表 4 第 1 行（SLM-printed） · micromachines-13-00331-t004 · tbody/tr[1] · 列 3,4 · SLM-printed"
+        ],
+        [
+          "PMC8911846/As-printed/EL",
+          "表 3 第 1 行（As-printed，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[1] · 列 8,9,10 · As-printed"
+        ],
+        [
+          "PMC8911846/As-printed/UTS",
+          "表 3 第 1 行（As-printed，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[1] · 列 8,9,10 · As-printed"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC8875346/SLM-printed/EL",
+          "表 4 第 1 行（SLM-printed）"
+        ],
+        [
+          "PMC8875346/SLM-printed/UTS",
+          "表 4 第 1 行（SLM-printed）"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/850",
+        "PMC8875346/950",
+        "PMC8875346/1050"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 4 条。"
+    },
+    {
+      "question": "片层组织且炉冷的试样里，哪些抗拉强度低于 900 MPa？",
+      "kind": "多跳",
+      "gold": {
+        "PMC8911846/HT1020FC/UTS": "833",
+        "PMC12787245/S4-1000/UTS": "710 ± 18"
+      },
+      "winner": "平局",
+      "kg": "PMC12787245/S4-1000 · UTS 710 ± 18 MPa；PMC8911846/HT1020FC · UTS 833 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC12787245/S4-1000 · UTS 710 ± 18 MPa；PMC8911846/HT1020FC · UTS 833 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [
+        [
+          "PMC12787245/S4-1000/UTS",
+          "表 9 Ti-6Al-4V 分组 S4-1000 行，Rm 和 A 两列 · materials-19-00080-t009 · tbody/tr[6] · 列 3,5 · S4-1000"
+        ],
+        [
+          "PMC8911846/HT1020FC/UTS",
+          "表 3 第 5 行（HT1020FC，T.E 为总延伸率） · materials-15-01978-t003 · tbody/tr[5] · 列 8,9,10 · HT1020FC"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12787245/S4-1000/UTS",
+          "表 9 Ti-6Al-4V 分组 S4-1000 行，Rm 和 A 两列"
+        ],
+        [
+          "PMC8911846/HT1020FC/UTS",
+          "表 3 第 5 行（HT1020FC，T.E 为总延伸率）"
+        ]
+      ],
+      "retrieved": [
+        "PMC12787245/S2-900",
+        "PMC12787245/S4-1000",
+        "PMC8911846/HT1020FC",
+        "PMC8911846/HT850FC"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 证据与报告值齐全。"
+    },
+    {
+      "question": "原始态试样的抗拉强度低于 950 MPa 的有哪些？",
+      "kind": "多跳",
+      "gold": {
+        "PMC11433528/S5/UTS": "755 ± 25",
+        "PMC11433528/S8/UTS": "805 ± 38",
+        "PMC12787245/S0-as-build/UTS": "914 ± 5"
+      },
+      "winner": "知识体",
+      "kg": "PMC11433528/S5 · UTS 755 ± 25 MPa；PMC11433528/S8 · UTS 805 ± 38 MPa；PMC12787245/S0-as-build · UTS 914 ± 5 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "rag": "PMC12787245/S0-as-build · UTS 914 ± 5 MPa。",
+      "kg_ok": true,
+      "rag_ok": false,
+      "kg_refs": [
+        [
+          "PMC11433528/S5/UTS",
+          "表 6 Ti-6Al-4V 分组 S5，Rp0.2、Rm、A25mm 三列 · materials-17-04604-t006 · tbody/tr[7] · 列 3,4,5 · S5"
+        ],
+        [
+          "PMC11433528/S8/UTS",
+          "表 6 Ti-6Al-4V 分组 S8，Rp0.2、Rm、A25mm 三列 · materials-17-04604-t006 · tbody/tr[10] · 列 3,4,5 · S8"
+        ],
+        [
+          "PMC12787245/S0-as-build/UTS",
+          "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列 · materials-19-00080-t009 · tbody/tr[2] · 列 3,5 · S0-as-build"
+        ]
+      ],
+      "rag_refs": [
+        [
+          "PMC12787245/S0-as-build/UTS",
+          "表 9 Ti-6Al-4V 分组 S0-as-build 行，Rm 和 A 两列"
+        ]
+      ],
+      "retrieved": [
+        "PMC8875346/SLM-printed",
+        "PMC8875346/950",
+        "PMC12787245/S0-as-build",
+        "PMC8911846/As-printed"
+      ],
+      "reason": "知识体证据与报告值齐全。RAG 漏答 2 条。"
+    },
+    {
+      "question": "PMC8875346 950 °C 退火的屈服强度是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8875346/950",
+        "PMC8875346/850",
+        "PMC8875346/1050",
+        "PMC8875346"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    },
+    {
+      "question": "PMC8509325 的抗拉强度是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8509325",
+        "PMC8509325/As-built",
+        "PMC8509325/1000 °C"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    },
+    {
+      "question": "PMC8911846 的疲劳寿命是多少？",
+      "kind": "拒答",
+      "gold": {},
+      "winner": "平局",
+      "kg": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "rag": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "kg_ok": true,
+      "rag_ok": true,
+      "kg_refs": [],
+      "rag_refs": [],
+      "retrieved": [
+        "PMC8911846/HT1020FC",
+        "PMC8911846",
+        "PMC8911846/As-printed",
+        "PMC8911846/HT850WC"
+      ],
+      "reason": "知识体证据不足，正确拒答。RAG 证据不足，正确拒答。"
+    }
+  ],
+  "latency_n": 105,
+  "baseline_correct_by_k": {
+    "1": 5,
+    "4": 12,
+    "8": 13,
+    "125": 15
+  },
+  "mode": "llm",
+  "calls": [
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-1",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-2",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-3",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-4",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-4",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-5",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-6",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-6",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-7",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-7",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-7-1",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-7-2",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-8",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-9",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "Supervisor",
+      "status": "ok",
+      "task": "batch-10",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/As-printed",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 654,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "error",
+      "task": "PMC8911846/As-printed",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1999,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8911846/As-printed",
+      "tokens": 668
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/HT850FC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/HT850FC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8911846/HT850FC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/HT850WC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/HT850WC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8911846/HT850WC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8911846/HT1020FC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8911846/HT1020FC",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8875346/SLM-printed",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8875346/SLM-printed",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8875346/850",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8875346/850",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8875346/950",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8875346/950",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8875346/1050",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8875346/1050",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/AF-H",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1708,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC10648098/AF-H",
+      "tokens": 699
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/AF-V",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC10648098/AF-V",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/HLT-H",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/HLT-H",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 2304,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC10648098/HLT-H",
+      "tokens": 732
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/HLT-V",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC10648098/HLT-V",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1521,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "error",
+      "task": "PMC10648098/HLT-V",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1289,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC10648098/HLT-V",
+      "tokens": 725
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8509325/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8509325/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC8509325/1000 °C",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC8509325/1000 °C",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC11433528/S5",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC11433528/S5",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC11433528/S8",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC11433528/S8",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC11433528/S8",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC6356939/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC6356939/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC6356939/Stress relieving",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC6356939/Stress relieving",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S0-as-build",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S0-as-build",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC12787245/S0-as-build",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S2-900",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S2-900",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 618,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "error",
+      "task": "PMC12787245/S2-900",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 4221,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S2-900",
+      "tokens": 600
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 17816,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC12787245/S2-900",
+      "tokens": 715
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12787245/S4-1000",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC12787245/S4-1000",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC5951421/SLM",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC5951421/SLM",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12347111/AT",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC12347111/AT",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC12347111/HIP",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC12347111/HIP",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC13363186/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC13363186/As-built",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 30356,
+      "error": "TimeoutError",
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "error",
+      "task": "PMC13363186/As-built",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1102,
+      "error": "HTTP 429 / 1302",
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "error",
+      "task": "PMC13363186/As-built",
+      "tokens": null
+    },
+    {
+      "attempt": 3,
+      "cached": false,
+      "elapsed_ms": 1066,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "GLMExtractAgent",
+      "status": "error",
+      "task": "PMC13363186/As-built",
+      "tokens": null
+    },
+    {
+      "attempt": 4,
+      "cached": false,
+      "elapsed_ms": 5898,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "GLMExtractAgent",
+      "status": "ok",
+      "task": "PMC13363186/As-built",
+      "tokens": 670
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 2046,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "SemanticVerifier",
+      "status": "error",
+      "task": "PMC13363186/As-built",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 4852,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "SemanticVerifier",
+      "status": "ok",
+      "task": "PMC13363186/As-built",
+      "tokens": 656
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "ConflictArbiter",
+      "status": "ok",
+      "task": "PMC11433528/S8/EL | PMC12787245/S0-as-build/EL",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": true,
+      "elapsed_ms": 0,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "ConflictArbiter",
+      "status": "ok",
+      "task": "PMC11433528/S8/UTS | PMC12787245/S0-as-build/UTS",
+      "tokens": 0
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 6605,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-8a7677682fec",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1739,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-8a7677682fec",
+      "tokens": 476
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 898,
+      "error": "HTTP 429 / 1302",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-a0b3197c11ec",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1552,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-a0b3197c11ec",
+      "tokens": null
+    },
+    {
+      "attempt": 3,
+      "cached": false,
+      "elapsed_ms": 1251,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-a0b3197c11ec",
+      "tokens": 467
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 2228,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-e55b5d3edb0f",
+      "tokens": 478
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 3690,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-6a4faf306d49",
+      "tokens": 478
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1262,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-70c7c7e2dfd0",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 2989,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-70c7c7e2dfd0",
+      "tokens": 492
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1993,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-392f2fc76ca7",
+      "tokens": 470
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 951,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-9cc4cda6beeb",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 2491,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-9cc4cda6beeb",
+      "tokens": 470
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1546,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-bb88f097625b",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1402,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-bb88f097625b",
+      "tokens": 494
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 2682,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-74193e4df143",
+      "tokens": 478
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1390,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-f0ca13a2b9b6",
+      "tokens": 481
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1352,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-1511ed0ed071",
+      "tokens": 489
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1097,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-5c68b6c08cc0",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1171,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-5c68b6c08cc0",
+      "tokens": 477
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1169,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-f0a3fee3a392",
+      "tokens": 482
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 466,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-fa4b53ce53f4",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 2757,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-fa4b53ce53f4",
+      "tokens": 473
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1198,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-8bfad96cd046",
+      "tokens": 468
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 5978,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-e7af826e0f08",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 3003,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-e7af826e0f08",
+      "tokens": 499
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 6627,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-d7d684053e7f",
+      "tokens": 478
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1083,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-4e7097ceb535",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 991,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-4e7097ceb535",
+      "tokens": 566
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 811,
+      "error": "HTTP 429 / 1305",
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "error",
+      "task": "q-40ecadfc6bdc",
+      "tokens": null
+    },
+    {
+      "attempt": 2,
+      "cached": false,
+      "elapsed_ms": 1358,
+      "error": null,
+      "model": "glm-4-flash-250414",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-40ecadfc6bdc",
+      "tokens": 474
+    },
+    {
+      "attempt": 1,
+      "cached": false,
+      "elapsed_ms": 1850,
+      "error": null,
+      "model": "glm-4.7-flash",
+      "role": "QueryPlanner",
+      "status": "ok",
+      "task": "q-8bb28ab57a45",
+      "tokens": 470
+    }
+  ],
+  "planner_bench": [
+    {
+      "answer": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "elapsed_ms": 9370,
+      "ids": [
+        "PMC8911846/HT850FC/UTS"
+      ],
+      "ok": true,
+      "question": "PMC8911846 HT850FC 的抗拉强度是多少？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · UTS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "elapsed_ms": 6715,
+      "ids": [
+        "PMC10648098/AF-V/YS"
+      ],
+      "ok": true,
+      "question": "PMC10648098 AF-V 的屈服强度是多少？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · YS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 YS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC6356939/Stress relieving · Hardness 390 ± 18 HV。",
+      "elapsed_ms": 2238,
+      "ids": [
+        "PMC6356939/Stress relieving/Hardness"
+      ],
+      "ok": true,
+      "question": "PMC6356939 去应力后的硬度是多少？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · Hardness、去应力",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 Hardness",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC12347111/HIP · EL 16.3 %。",
+      "elapsed_ms": 3698,
+      "ids": [
+        "PMC12347111/HIP/EL"
+      ],
+      "ok": true,
+      "question": "PMC12347111 热等静压后的延伸率是多少？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 EL",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC8911846/HT850FC · UTS 986 MPa；PMC8911846/HT850WC · UTS 930 MPa。",
+      "elapsed_ms": 5261,
+      "ids": [
+        "PMC8911846/HT850FC/UTS",
+        "PMC8911846/HT850WC/UTS"
+      ],
+      "ok": true,
+      "question": "PMC8911846 中 850 °C 炉冷和水淬的抗拉强度分别是多少？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · UTS、水淬、炉冷",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC8509325/1000 °C · UCS 1182 MPa；PMC8509325/As-built · UCS 1512 MPa。",
+      "elapsed_ms": 2000,
+      "ids": [
+        "PMC8509325/1000 °C/UCS",
+        "PMC8509325/As-built/UCS"
+      ],
+      "ok": true,
+      "question": "PMC8509325 的抗压强度如何变化？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · UCS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UCS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC8875346/950 · EL 14 ± 0.1 %。",
+      "elapsed_ms": 4452,
+      "ids": [
+        "PMC8875346/950/EL"
+      ],
+      "ok": true,
+      "question": "PMC8875346 中延伸率最高的试样是哪个？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · EL",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 EL",
+        "在匹配组内按中心值取极值",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC10648098/HLT-H · EL 18.5 ± 4.1 %，UTS 1089 ± 8 MPa；PMC10648098/HLT-V · EL 15.8 ± 2.8 %，UTS 1092 ± 2 MPa。",
+      "elapsed_ms": 3958,
+      "ids": [
+        "PMC10648098/HLT-H/EL",
+        "PMC10648098/HLT-H/UTS",
+        "PMC10648098/HLT-V/EL",
+        "PMC10648098/HLT-V/UTS"
+      ],
+      "ok": true,
+      "question": "多步热处理后，哪些三态组织试样的 UTS ≥ 1080 MPa 且延伸率 ≥ 15%？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS、EL",
+        "且满足 UTS >= 1080，EL >= 15",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "elapsed_ms": 2688,
+      "ids": [
+        "PMC10648098/AF-V/YS"
+      ],
+      "ok": true,
+      "question": "含马氏体的原始态试样中，哪一个屈服强度最高？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 YS",
+        "在匹配组内按中心值取极值",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC10648098/AF-H · EL 7.4 ± 1.4 %，UTS 1368 ± 9 MPa；PMC8875346/SLM-printed · EL 7.8 ± 0.1 %，UTS 1204 ± 32 MPa；PMC8911846/As-printed · EL 8 %，UTS 1180 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "elapsed_ms": 1396,
+      "ids": [
+        "PMC10648098/AF-H/EL",
+        "PMC10648098/AF-H/UTS",
+        "PMC8875346/SLM-printed/EL",
+        "PMC8875346/SLM-printed/UTS",
+        "PMC8911846/As-printed/EL",
+        "PMC8911846/As-printed/UTS"
+      ],
+      "ok": true,
+      "question": "哪些试样 UTS ≥ 1100 MPa 且延伸率 ≥ 7%？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "GLM 查询规划 · facts · EL、UTS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS、EL",
+        "且满足 UTS >= 1100，EL >= 7",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC12787245/S4-1000 · UTS 710 ± 18 MPa；PMC8911846/HT1020FC · UTS 833 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "elapsed_ms": 1360,
+      "ids": [
+        "PMC12787245/S4-1000/UTS",
+        "PMC8911846/HT1020FC/UTS"
+      ],
+      "ok": true,
+      "question": "片层组织且炉冷的试样里，哪些抗拉强度低于 900 MPa？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "且满足 UTS < 900",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC11433528/S5 · UTS 755 ± 25 MPa；PMC11433528/S8 · UTS 805 ± 38 MPa；PMC12787245/S0-as-build · UTS 914 ± 5 MPa。跨论文仅比较报告值，取向和测试条件可能不同。",
+      "elapsed_ms": 3279,
+      "ids": [
+        "PMC11433528/S5/UTS",
+        "PMC11433528/S8/UTS",
+        "PMC12787245/S0-as-build/UTS"
+      ],
+      "ok": true,
+      "question": "原始态试样的抗拉强度低于 950 MPa 的有哪些？",
+      "reason": "证据与报告值齐全",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "且满足 UTS < 950",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "elapsed_ms": 1180,
+      "ids": [],
+      "ok": true,
+      "question": "PMC8875346 950 °C 退火的屈服强度是多少？",
+      "reason": "证据不足，正确拒答",
+      "steps": [
+        "GLM 查询规划 · facts · YS、退火",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 YS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "elapsed_ms": 4234,
+      "ids": [],
+      "ok": true,
+      "question": "PMC8509325 的抗拉强度是多少？",
+      "reason": "证据不足，正确拒答",
+      "steps": [
+        "GLM 查询规划 · facts · UTS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "当前证据不足，无法回答。未命中不代表文献没有报道。",
+      "elapsed_ms": 1201,
+      "ids": [],
+      "ok": true,
+      "question": "PMC8911846 的疲劳寿命是多少？",
+      "reason": "证据不足，正确拒答",
+      "steps": [
+        "保守拒答 · 不支持的性能或阈值"
+      ]
+    }
+  ],
+  "build_usage": {
+    "attempts": 84,
+    "by_model": {
+      "glm-4-flash-250414": 40,
+      "glm-4.7-flash": 44
+    },
+    "by_role": {
+      "ConflictArbiter": 2,
+      "GLMExtractAgent": 39,
+      "SemanticVerifier": 28,
+      "Supervisor": 15
+    },
+    "cached": 69,
+    "delivered_by": {
+      "glm-4-flash-250414": 40,
+      "glm-4.7-flash": 37
+    },
+    "retries": 7,
+    "successful": 77,
+    "tokens": 5465,
+    "usage_missing": 7
+  },
+  "planner_examples": [
+    {
+      "answer": "PMC10648098/HLT-H · UTS 1089 ± 8 MPa。",
+      "elapsed_ms": 10011,
+      "ids": [
+        "PMC10648098/HLT-H/UTS"
+      ],
+      "question": "粉末 Al ≥ 6.5% 且含三态组织的水平试样，室温抗拉强度是多少？",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC11433528/S8 · UTS 805 ± 38 MPa；PMC12787245/S0-as-build · UTS 914 ± 5 MPa。条件待核对，相同标称工艺下 S8 与 S0-as-build 的 UTS 相差 13.5%（以较小值为基准），保留双方。仲裁意见 · 报告值差异显著，但试样取向未核实，且左文试样数与右文不一致，需进一步核查。",
+      "elapsed_ms": 6633,
+      "ids": [
+        "PMC11433528/S8/UTS",
+        "PMC12787245/S0-as-build/UTS"
+      ],
+      "question": "哪些原始态抗拉强度存在跨文献差异？",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "展开差异关系两端"
+      ]
+    },
+    {
+      "answer": "摘要命中 5 篇，仅表示概念共现。",
+      "elapsed_ms": 3086,
+      "ids": [],
+      "question": "哪些文献摘要同时提到疲劳和热处理？",
+      "steps": [
+        "规则回退 · 模型计划不可用，已核对原问题的全部受支持条件",
+        "摘要概念索引",
+        "交集筛选 热处理、疲劳"
+      ]
+    },
+    {
+      "answer": "PMC8911846/HT850FC · UTS 986 MPa。",
+      "elapsed_ms": 3179,
+      "ids": [
+        "PMC8911846/HT850FC/UTS"
+      ],
+      "question": "PMC8911846 HT850FC 的极限抗拉应力是多少？",
+      "steps": [
+        "GLM 查询规划 · facts · UTS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 UTS",
+        "回读表格或正文依据"
+      ]
+    },
+    {
+      "answer": "PMC10648098/AF-V · YS 1400 ± 8 MPa。",
+      "elapsed_ms": 1856,
+      "ids": [
+        "PMC10648098/AF-V/YS"
+      ],
+      "question": "PMC10648098 AF-V 的 yield strength 是多少？",
+      "steps": [
+        "GLM 查询规划 · facts · YS",
+        "快照 v1 · Ti-6Al-4V",
+        "关联文献、试样及工艺",
+        "匹配组织与测试条件",
+        "同一试样关联 YS",
+        "回读表格或正文依据"
+      ]
+    }
+  ],
+  "planner_usage": {
+    "attempts": 31,
+    "by_model": {
+      "glm-4-flash-250414": 10,
+      "glm-4.7-flash": 21
+    },
+    "by_role": {
+      "QueryPlanner": 31
+    },
+    "cached": 0,
+    "delivered_by": {
+      "glm-4-flash-250414": 10,
+      "glm-4.7-flash": 10
+    },
+    "retries": 11,
+    "successful": 20,
+    "tokens": 9660,
+    "usage_missing": 11
+  },
+  "planner_routes": {
+    "GLM 查询规划": {
+      "questions": 9,
+      "correct": 9
+    },
+    "规则回退": {
+      "questions": 5,
+      "correct": 5
+    },
+    "保守拒答": {
+      "questions": 1,
+      "correct": 1
+    }
+  },
+  "total_usage": {
+    "attempts": 115,
+    "successful": 97,
+    "retries": 18,
+    "cached": 69,
+    "tokens": 15125,
+    "usage_missing": 18,
+    "by_role": {
+      "Supervisor": 15,
+      "GLMExtractAgent": 39,
+      "SemanticVerifier": 28,
+      "ConflictArbiter": 2,
+      "QueryPlanner": 31
+    },
+    "by_model": {
+      "glm-4.7-flash": 65,
+      "glm-4-flash-250414": 50
+    },
+    "delivered_by": {
+      "glm-4.7-flash": 47,
+      "glm-4-flash-250414": 50
+    }
+  }
+}

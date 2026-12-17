@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>LPBF Ti-6Al-4V · 材料知识体</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 8v8m12-5v1q0 3-4 3H9q-3 0-3 2"/></symbol>
+    <symbol id="docs" viewBox="0 0 24 24"><path d="M4 4v16M8 4v16m4-16v16m4-15 5 14"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 20h18M5 16v-5m7 5V4m7 12V8"/></symbol>
+    <symbol id="scatter" viewBox="0 0 24 24"><path d="M3 3v18h18"/><circle cx="8" cy="13" r="1.5"/><circle cx="10" cy="6" r="1.5"/><circle cx="16" cy="10" r="1.5"/><circle cx="19" cy="16" r="1.5"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1 1 9M4 4v5h5"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M12 4h8v8m0-8-10 10M9 5H5q-2 0-2 2v12q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M4 2h10l6 6v14H4zM14 2v6h6M8 12h8m-8 5h5"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M12 2q4 3 9 3v6q0 7-9 11-9-4-9-11V5q5 0 9-3Z M8 12l3 3 5-6"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#query">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <path fill="#1354c9" d="m2 24 16 8 16-8v4l-16 8-16-8Z"/>
+          <path fill="#4388ff" d="m2 17 16 8 16-8v4l-16 8-16-8Z"/>
+          <path fill="#1659df" d="m2 10 16-8 16 8-16 8Zm0 0 16 8v4L2 14Z"/>
+          <path fill="#77b3ff" d="m34 10-16 8v4l16-8Z"/>
+        </svg>
+        材料知识体
+      </a>
+      <nav aria-label="主导航">
+        <a href="#query"><svg class="icon"><use href="#search"/></svg>知识查询</a>
+        <a href="#strength"><svg class="icon"><use href="#scatter"/></svg>强塑性图</a>
+        <a href="#papers"><svg class="icon"><use href="#docs"/></svg>文献库</a>
+        <a href="#pipeline"><svg class="icon"><use href="#branch"/></svg>流水线</a>
+        <a href="#compare"><svg class="icon"><use href="#chart"/></svg>对照评测</a>
+      </nav>
+      <a class="local" href="#pipeline" title="查看快照构建与模型调用">
+        <i></i><span id="build-mode">读取快照</span><span id="snapshot"></span>
+      </a>
+      <button type="button" id="reload" class="square" title="刷新本地数据" aria-label="刷新本地数据">
+        <svg class="icon"><use href="#refresh"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="status" role="status">正在读取本地知识体…</div>
+    <section id="query" hidden>
+      <div class="hero">
+        <svg class="powder" viewBox="0 0 334 144" aria-hidden="true">
+          <defs>
+            <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+              <path d="M0 0v5" stroke="#578ce7" stroke-width="2"/>
+            </pattern>
+            <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#7dafff" stop-opacity="0"/><stop offset="1" stop-color="#2464ff" stop-opacity=".84"/>
+            </linearGradient>
+            <linearGradient id="plate">
+              <stop stop-color="#c9e1ff"/><stop offset="1" stop-color="#ebf5ff"/>
+            </linearGradient>
+            <radialGradient id="glow">
+              <stop stop-color="white"/><stop offset=".25" stop-color="#e1faff"/><stop offset="1" stop-color="#39a8ff" stop-opacity="0"/>
+            </radialGradient>
+            <g id="slab" stroke="#4e87e8" stroke-linejoin="round">
+              <path d="m58 51 99 36 118-45v6L157 93 58 57Z" fill="#97c1ff"/>
+              <path d="m58 51 99 36v6L58 57Z" fill="#609afa"/>
+              <path d="m58 51 118-45 99 36-118 45Z" fill="url(#plate)"/>
+            </g>
+          </defs>
+          <g fill="none" stroke="#94baf7" stroke-dasharray="4 4">
+            <path d="M17 106 295 0M39 145 332 32M332 125 9 7M238 145 0 58"/>
+            <path d="M58 45v58M157 72v71M275 36v55"/>
+          </g>
+          <g transform="translate(0 14)">
+            <use href="#slab" y="29" opacity=".3"/>
+            <use href="#slab" y="15" opacity=".7"/>
+            <use href="#slab"/>
+            <path d="m58 51 118-45 99 36-118 45Z" fill="url(#hatch)"/>
+            <path d="m58 51 118-45 41 15-117 45Z" fill="#407ffa" opacity=".85"/>
+            <path d="m100 66 78-30" stroke="#fff" stroke-width="2"/>
+            <path d="M163 -15h30l-15 51Z" fill="url(#beam)"/>
+            <path d="M178-15v51" stroke="#488aff" stroke-width="1.4"/>
+            <ellipse cx="178" cy="36" rx="23" ry="14" fill="url(#glow)"/>
+            <circle cx="178" cy="36" r="3" fill="white"/>
+            <path d="M170 30l-7-6m24 3 8-8m-2 12 11-3m-20-8 2-5" stroke="#3982fa"/>
+          </g>
+        </svg>
+        <h1>Ti-6Al-4V 钛合金 <span>LPBF</span></h1>
+        <div id="counts"></div>
+      </div>
+      <form id="ask">
+        <svg class="icon"><use href="#search"/></svg>
+        <input id="question" aria-label="输入查询" aria-describedby="query-mode" type="search" required maxlength="300" placeholder="查询工艺、组织与力学性能…" autocomplete="off">
+        <button id="submit" type="submit" class="primary">查询</button>
+      </form>
+      <div id="query-mode"></div>
+      <div id="examples"></div>
+      <div id="response" aria-live="polite"></div>
+    </section>
+    <section id="strength" hidden></section>
+    <section id="papers" hidden></section>
+    <section id="pipeline" hidden></section>
+    <section id="compare" hidden></section>
+  </main>
+  <dialog aria-labelledby="dialog-title">
+    <div class="head">
+      <h2 id="dialog-title"></h2>
+      <button class="square" aria-label="关闭" id="dismiss"><svg class="icon"><use href="#close"/></svg></button>
+    </div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>
