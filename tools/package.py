@@ -42,7 +42,7 @@ def public_files(root):
 
 def main():
     archive = BUILD / "LPBF-Ti64-Demo.zip"
-    archive.parent.mkdir(exist_ok=True)
+    archive.parent.mkdir(parents=True, exist_ok=True)
     files = public_files(ROOT)
     with ZipFile(archive, "w", ZIP_DEFLATED) as z:
         for file in files:
